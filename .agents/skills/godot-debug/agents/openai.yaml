@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Debug"
+  short_description: "Reproduce and diagnose Godot runtime failures"
+  default_prompt: "Use $godot-debug to reproduce and fix this intermittent collision failure."

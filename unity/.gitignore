@@ -1,0 +1,14 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Bb]uilds/
+UserSettings/
+.vs/
+*.csproj
+*.sln
+*.slnx
+*.user
+/Assets/Resources/Moonmart/Media/
+
+/Assets/Resources/Moonmart/Media.meta

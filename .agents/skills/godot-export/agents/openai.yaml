@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Export"
+  short_description: "Build and verify Godot export artifacts"
+  default_prompt: "Use $godot-export to build and smoke-test the project's Web preset."

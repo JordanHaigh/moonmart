@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot World Building"
+  short_description: "Build and inspect Godot levels and terrain"
+  default_prompt: "Use $godot-world-building to paint this level and verify representative cells and navigation."

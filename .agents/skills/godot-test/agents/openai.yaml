@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Test"
+  short_description: "Write and run Godot behavior tests and scenarios"
+  default_prompt: "Use $godot-test to build an input-driven regression check for this scene."

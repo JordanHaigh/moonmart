@@ -36,7 +36,8 @@
     "initial_wait_max": 14,
     "interval_min": 10,
     "interval_max": 18,
-    "walk_speed": 48
+    "walk_speed": 48,
+    "no_behavior_retry_seconds": 3
   },
   "ambient_behaviors": [
     {"id":"rest_cat_bed","anchor":"cat_bed","requires_sleep_spot":"cat_bed","weight":1.0,"duration_seconds":6,"cooldown_seconds":34},

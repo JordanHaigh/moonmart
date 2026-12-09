@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Assets"
+  short_description: "Integrate and audit Godot game assets"
+  default_prompt: "Use $godot-assets to trace this sprite through import and verify its runtime animation."

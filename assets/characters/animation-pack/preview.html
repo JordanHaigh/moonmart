@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonmart sprite preview</title>
+<style>
+  :root { color-scheme: dark; font: 16px system-ui, sans-serif; background: #1b1622; color: #f7eadb; }
+  body { max-width: 36rem; margin: 2rem auto; padding: 0 1rem; }
+  h1 { font: 2.2rem Georgia, serif; }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-block: 1rem; }
+  label { display: grid; gap: .4rem; }
+  select, button { font: inherit; border: 1px solid #68536e; border-radius: .4rem; padding: .5rem; background: #34263e; color: inherit; }
+  canvas { display: block; width: 100%; background: #2f2338; border: 1px solid #68536e; border-radius: .75rem; }
+  canvas.light { background: #efe2cb; }
+  a { color: #f5c798; }
+</style>
+<h1>Moonmart sprite preview</h1>
+<div class="controls">
+  <label>Character <select id="character"></select></label>
+  <label>Animation <select id="animation"></select></label>
+</div>
+<canvas id="stage" width="576" height="284" aria-label="Sprite animation preview"></canvas>
+<div class="controls">
+  <button id="play" type="button">Play</button>
+  <button id="step" type="button">Next frame</button>
+  <button id="background" type="button">Light background</button>
+  <a id="atlas" target="_blank" rel="noopener">Open sprite sheet</a>
+</div>
+<p id="status"></p>
+<script src="animations.js"></script>
+<script>
+  const character = document.getElementById('character');
+  const animation = document.getElementById('animation');
+  const stage = document.getElementById('stage');
+  const context = stage.getContext('2d');
+  const play = document.getElementById('play');
+  const step = document.getElementById('step');
+  const background = document.getElementById('background');
+  const atlas = document.getElementById('atlas');
+  const status = document.getElementById('status');
+  const groups = Object.keys(animationPack.characters);
+  let clip, artwork, frame = 0, start = 0, playing = false, selection = 0;
+
+  function options(select, labels) {
+    select.replaceChildren(...labels.map((label, index) => new Option(label, index)));
+  }
+
+  function draw(elapsed = 0) {
+    context.clearRect(0, 0, stage.width, stage.height);
+    if (!artwork || !clip) return;
+    const { rect: [x, y, width, height], pivot: [px, py] } = clip.frames[frame];
+    const scale = 156 / clip.referenceHeight;
+    context.save();
+    const bob = (clip.bob ?? 0) * Math.sin(elapsed * Math.PI * 2 / 2400);
+    context.translate(stage.width / 2, stage.height - 36 + bob);
+    if (clip.mirror) context.scale(-1, 1);
+    context.drawImage(artwork, x, y, width, height, -px * scale, -py * scale, width * scale, height * scale);
+    context.restore();
+    status.textContent = `Frame ${frame + 1} of ${clip.frames.length} · ${clip.fps} fps`;
+  }
+
+  function setPlaying(value) {
+    playing = value;
+    play.textContent = value ? 'Pause' : 'Play';
+  }
+
+  function selectClip() {
+    const ticket = ++selection;
+    const group = animationPack.characters[groups[character.value]];
+    clip = group[animation.value];
+    artwork = null;
+    frame = 0;
+    setPlaying(false);
+    draw();
+    play.disabled = step.disabled = true;
+    atlas.href = clip.image;
+    status.textContent = 'Loading sprite sheet…';
+    const newArtwork = new Image();
+    newArtwork.onload = () => {
+      if (ticket !== selection) return;
+      artwork = newArtwork;
+      play.disabled = step.disabled = clip.frames.length < 2;
+      draw();
+    };
+    newArtwork.onerror = () => {
+      if (ticket === selection) status.textContent = 'Could not load the sprite sheet.';
+    };
+    newArtwork.src = clip.image;
+  }
+
+  function selectCharacter() {
+    const group = animationPack.characters[groups[character.value]];
+    options(animation, group.map(({ name }) => name));
+    selectClip();
+  }
+
+  function tick(time) {
+    if (playing) {
+      const elapsed = Math.max(0, time - start);
+      const frameIndex = Math.floor(elapsed * clip.fps / 1000);
+      const next = clip.loop ? frameIndex % clip.frames.length : Math.min(frameIndex, clip.frames.length - 1);
+      if (frame !== next || clip.bob) {
+        frame = next;
+        draw(elapsed);
+      }
+      if (!clip.loop && frameIndex >= clip.frames.length) setPlaying(false);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  play.onclick = () => {
+    if (playing) {
+      setPlaying(false);
+      return;
+    }
+    if (!clip.loop && frame === clip.frames.length - 1) frame = 0;
+    start = performance.now() - frame * 1000 / clip.fps;
+    setPlaying(true);
+    draw();
+  };
+  step.onclick = () => {
+    setPlaying(false);
+    frame = (frame + 1) % clip.frames.length;
+    draw();
+  };
+  background.onclick = () => {
+    const light = stage.classList.toggle('light');
+    background.textContent = light ? 'Dark background' : 'Light background';
+  };
+  character.onchange = selectCharacter;
+  animation.onchange = selectClip;
+  options(character, groups);
+  selectCharacter();
+  requestAnimationFrame(tick);
+</script>
+</html>

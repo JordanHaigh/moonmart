@@ -1,0 +1,4067 @@
+{
+  "regions": [
+    {
+      "id": "harbour",
+      "world": "harbour",
+      "name": "Moonwater Harbour",
+      "image": "moonwater_harbour",
+      "join": "bellwether_harbour_join",
+      "start": 3278,
+      "width": 1950,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 5228,
+      "zoom": 1.18,
+      "left": 154.37500000000009,
+      "right": 5124.40625,
+      "far": 624,
+      "near": 744,
+      "entry": {"x":1083,"y":681},
+      "path": [],
+      "note": "Walk west along the quay to the lighthouse. The road at the east end returns to Moonmart.",
+      "points": [
+        {"id":"harbour/parcel","x":4228.625,"y":665,"label":"Help Sabine with a delivery"},
+        {"id":"harbour/pier","x":4612.53125,"y":657,"label":"Look out over the harbour","feature":"harbourPier"},
+        {"id":"harbour/street","x":4945.25,"y":678,"label":"Take the road back to Moonmart","destination":"street"}
+      ]
+    },
+    {
+      "id": "street",
+      "world": "street",
+      "name": "Old Bellwether",
+      "image": "old_bellwether",
+      "join": "",
+      "start": 0,
+      "width": 1760,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 15144,
+      "zoom": 1.18,
+      "left": 159.5,
+      "right": 15049,
+      "far": 678,
+      "near": 808,
+      "entry": {"x":540,"y":725},
+      "path": [],
+      "note": "The coast road left of Moonmart leads to Moonwater Harbour. Follow the shopfronts east to the post office and Town Square.",
+      "points": [
+        {"id":"street/harbour","x":203.5,"y":735,"label":"Take the coast road to Moonwater Harbour","destination":"harbour"},
+        {"id":"street/door","x":531.3,"y":684,"label":"Enter Moonmart"},
+        {"id":"street/post","x":1192.4,"y":700,"label":"Give Mara the parcel"}
+      ]
+    },
+    {
+      "id": "square",
+      "world": "street",
+      "name": "Bellwether Town Square",
+      "image": "bellwether_square",
+      "join": "bellwether_square_join",
+      "start": 1624,
+      "width": 2700,
+      "mirror": false,
+      "source": 2700,
+      "sceneWidth": 15144,
+      "zoom": 1.18,
+      "left": 159.5,
+      "right": 15049,
+      "far": 590,
+      "near": 754,
+      "entry": {"x":900,"y":660},
+      "path": [],
+      "note": "Take the stone arch west of the stalls into Lantern Lane. Walk east past the clock tower to the houses.",
+      "points": [
+        {"id":"square/lane","x":1914,"y":677,"label":"Enter Lantern Lane","destination":"lane"},
+        {"id":"square/notice","x":2606,"y":598,"label":"Read the town noticeboard","feature":"squareNotice"},
+        {"id":"square/fountain","x":3108,"y":600,"label":"Look into the fountain","feature":"squareFountain"},
+        {"id":"square/clock","x":4015,"y":592,"label":"Look up at the clock tower","feature":"squareClock"}
+      ]
+    },
+    {
+      "id": "lane",
+      "world": "lane",
+      "name": "Lantern Lane",
+      "image": "lantern_lane",
+      "join": "",
+      "start": 0,
+      "width": 3200,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 3200,
+      "zoom": 1.18,
+      "left": 100,
+      "right": 3090,
+      "far": 702,
+      "near": 824,
+      "entry": {"x":540,"y":753},
+      "path": [],
+      "note": "Enter through the lamplit arch west of the Town Square stalls. The same arch leads back to Bellwether.",
+      "points": [
+        {"id":"lane/exit","x":372,"y":728,"label":"Return to Bellwether","destination":"square"},
+        {"id":"lane/bakery","x":1140,"y":728,"label":"Look into the bakery window","feature":"laneBakery"},
+        {"id":"lane/well","x":1755,"y":728,"label":"Look into the old well","feature":"laneWell"},
+        {"id":"lane/clocks","x":2560,"y":728,"label":"Inspect the clockmaker’s display","feature":"laneClocks"}
+      ]
+    },
+    {
+      "id": "homes",
+      "world": "street",
+      "name": "Bellwether Homes",
+      "image": "bellwether_homes",
+      "join": "bellwether_homes_join",
+      "start": 4188,
+      "width": 2500,
+      "mirror": false,
+      "source": 1330,
+      "sceneWidth": 15144,
+      "zoom": 1.18,
+      "left": 159.5,
+      "right": 15049,
+      "far": 705,
+      "near": 814,
+      "entry": {"x":530,"y":753},
+      "path": [],
+      "note": "The row houses sit between Town Square and the riverside promenade.",
+      "points": [
+        {"id":"homes/doorstep","x":4968.075187969925,"y":704,"label":"Read the note by the doorstep","feature":"homesNote"},
+        {"id":"homes/garden","x":5479.353383458647,"y":704,"label":"Look into the shared garden","feature":"homesGarden"}
+      ]
+    },
+    {
+      "id": "riverside",
+      "world": "street",
+      "name": "Riverside",
+      "image": "bellwether_riverside_wide",
+      "join": "bellwether_waterfront_join",
+      "start": 6552,
+      "width": 2500,
+      "mirror": false,
+      "source": 2500,
+      "sceneWidth": 15144,
+      "zoom": 1.18,
+      "left": 159.5,
+      "right": 15049,
+      "far": 707,
+      "near": 821,
+      "entry": {"x":930,"y":756},
+      "path": [],
+      "note": "Follow the promenade east past the stone bridge to Bellwether Station.",
+      "points": [
+        {"id":"riverside/bridge","x":7637,"y":704,"label":"Look out toward the river bridge","feature":"riverBridge"},
+        {"id":"riverside/landing","x":8499,"y":704,"label":"Look down at the river landing","feature":"riverLanding"}
+      ]
+    },
+    {
+      "id": "railway",
+      "world": "street",
+      "name": "Bellwether Station",
+      "image": "bellwether_station",
+      "join": "bellwether_station_join",
+      "start": 8916,
+      "width": 2500,
+      "mirror": false,
+      "source": 2500,
+      "sceneWidth": 15144,
+      "zoom": 1.18,
+      "left": 159.5,
+      "right": 15049,
+      "entry": {"x":930,"y":756},
+      "path": [{"x":0,"far":702,"near":821},{"x":2000,"far":701,"near":813},{"x":2270,"far":682,"near":776},{"x":2500,"far":658,"near":735}],
+      "note": "The village station is closed for the night. The public path east leads into Whisperwood.",
+      "points": [
+        {"id":"railway/timetable","x":10208,"y":704,"label":"Read the station timetable","feature":"townTimetable"},
+        {"id":"railway/trail","x":11206,"y":690,"label":"Look along the woodland path","feature":"stationTrail"}
+      ]
+    },
+    {
+      "id": "shop",
+      "world": "shop",
+      "name": "Moonmart",
+      "image": "shop",
+      "join": "",
+      "start": 0,
+      "width": 1600,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 1600,
+      "zoom": 1.43,
+      "left": 130,
+      "right": 1500,
+      "far": 550,
+      "near": 798,
+      "path": [],
+      "points": [
+        {"id":"shop/shelf","x":615,"y":564,"label":"Stockroom and deliveries"},
+        {"id":"shop/kettle","x":854,"y":564,"label":"Use the kettle"},
+        {"id":"shop/register","x":1278,"y":627,"label":"Use the register"},
+        {"id":"shop/exit","x":179,"y":624,"label":"Step out into Bellwether"},
+        {"id":"shop/threshold","x":1483,"y":627,"label":"Enter the hidden room"}
+      ]
+    },
+    {
+      "id": "room",
+      "world": "room",
+      "name": "The Hidden Midnight Room",
+      "image": "hidden_midnight_room",
+      "join": "",
+      "start": 0,
+      "width": 1600,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 1600,
+      "zoom": 1.43,
+      "left": 150,
+      "right": 1450,
+      "far": 678,
+      "near": 796,
+      "path": [],
+      "points": [
+        {"id":"room/ledger","x":660,"y":682,"label":"Read the old ledger"},
+        {"id":"room/pip","x":947,"y":690,"label":"Talk to Pip by the sofa"},
+        {"id":"room/platform","x":321,"y":685,"label":"Cross to the Midnight Platform"},
+        {"id":"room/exit","x":1406,"y":690,"label":"Return to Moonmart"}
+      ]
+    },
+    {
+      "id": "platform",
+      "world": "platform",
+      "name": "Midnight Platform",
+      "image": "midnight_platform",
+      "join": "",
+      "start": 0,
+      "width": 1600,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 1600,
+      "zoom": 1.39,
+      "left": 132,
+      "right": 1470,
+      "far": 696,
+      "near": 818,
+      "path": [],
+      "note": "Board with the Conductor. The east doorway returns to Moonmart through the Hidden Midnight Room.",
+      "points": [
+        {"id":"platform/conductor","x":790,"y":698,"label":"Talk to the Conductor"},
+        {"id":"platform/timetable","x":221,"y":698,"label":"Read the timetable at the booth"},
+        {"id":"platform/exit","x":1384,"y":700,"label":"Return to the Hidden Midnight Room"}
+      ]
+    },
+    {
+      "id": "train",
+      "world": "train",
+      "name": "Lastlight Express",
+      "image": "lastlight_express",
+      "join": "",
+      "start": 0,
+      "width": 1600,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 1600,
+      "zoom": 1.19,
+      "left": 137,
+      "right": 1480,
+      "far": 668,
+      "near": 816,
+      "path": [],
+      "note": "The Lastlight connects Midnight Platform and the Forgotten Station.",
+      "points": [
+        {"id":"train/windows","x":790,"y":680,"label":"Look out over the Between","feature":"windows"},
+        {"id":"train/door","x":1468,"y":683,"label":"Step onto the platform"}
+      ]
+    },
+    {
+      "id": "station",
+      "world": "station",
+      "name": "Forgotten Station",
+      "image": "forgotten_station",
+      "join": "",
+      "start": 0,
+      "width": 1600,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 1600,
+      "zoom": 1.23,
+      "left": 367,
+      "right": 1220,
+      "far": 668,
+      "near": 794,
+      "path": [],
+      "note": "Follow the viaduct to the Driftways, or board the return train at the far end of the platform.",
+      "points": [
+        {"id":"station/luggage","x":393,"y":749,"label":"Inspect the abandoned luggage","feature":"luggage"},
+        {"id":"station/lantern","x":821,"y":669,"label":"Look at the platform lantern","feature":"lantern"},
+        {"id":"station/viaduct","x":1080,"y":674,"label":"Look toward the viaduct","feature":"viaduct"},
+        {"id":"station/board","x":1194,"y":778,"label":"Board the Lastlight Express"}
+      ]
+    },
+    {
+      "id": "between",
+      "world": "between",
+      "name": "The Between · Driftways",
+      "image": "driftways",
+      "join": "",
+      "start": 0,
+      "width": 1600,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 1600,
+      "zoom": 1.1,
+      "left": 121,
+      "right": 1510,
+      "path": [
+        {"x":121,"far":478,"near":496},
+        {"x":213,"far":478,"near":498},
+        {"x":295,"far":475,"near":490},
+        {"x":344,"far":471,"near":483},
+        {"x":429,"far":468,"near":479},
+        {"x":476,"far":468,"near":480},
+        {"x":535,"far":470,"near":483},
+        {"x":604,"far":473,"near":486},
+        {"x":681,"far":472,"near":492},
+        {"x":758,"far":468,"near":494},
+        {"x":847,"far":470,"near":497},
+        {"x":928,"far":467,"near":488},
+        {"x":974,"far":469,"near":485},
+        {"x":1041,"far":465,"near":481},
+        {"x":1112,"far":465,"near":478},
+        {"x":1167,"far":466,"near":483},
+        {"x":1248,"far":470,"near":489},
+        {"x":1300,"far":469,"near":491},
+        {"x":1360,"far":465,"near":487},
+        {"x":1429,"far":456,"near":480},
+        {"x":1510,"far":451,"near":474}
+      ],
+      "note": "Cross both bridges to the colonnade. The gate on the first island leads back to the station.",
+      "points": [
+        {"id":"between/gate","x":153,"y":489,"label":"Return to the Forgotten Station"},
+        {"id":"between/bridge","x":474,"y":474,"label":"Inspect the old stone bridge","feature":"driftBridge"},
+        {"id":"between/falls","x":840,"y":482,"label":"Look down over the falls","feature":"driftFalls"},
+        {"id":"between/overlook","x":1451,"y":465,"label":"Look out from the colonnade","feature":"driftOverlook"}
+      ]
+    },
+    {
+      "id": "shore",
+      "world": "shore",
+      "name": "Forgotten Shore",
+      "image": "forgotten_shore",
+      "join": "",
+      "start": 0,
+      "width": 1600,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 1600,
+      "zoom": 1.13,
+      "left": 94,
+      "right": 1500,
+      "far": 618,
+      "near": 702,
+      "path": [],
+      "note": "The arch leads back to the Driftways. Take the moored boat to Memory Grove.",
+      "points": [
+        {"id":"shore/gate","x":154,"y":620,"label":"Return to the Driftways"},
+        {"id":"shore/boat","x":1100,"y":632,"label":"Inspect the moored boat","feature":"shoreBoat"},
+        {"id":"shore/arch","x":481,"y":623,"lampY":473,"lantern":"arch","label":"Light the arch lantern"},
+        {"id":"shore/quay","x":847,"y":623,"lampY":473,"lantern":"quay","label":"Light the quay lantern"},
+        {"id":"shore/steps","x":1260,"y":623,"lampY":473,"lantern":"steps","label":"Light the steps lantern"}
+      ]
+    },
+    {
+      "id": "grove",
+      "world": "grove",
+      "name": "Memory Grove",
+      "image": "memory_grove",
+      "join": "",
+      "start": 0,
+      "width": 1600,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 1600,
+      "zoom": 1.16,
+      "left": 110,
+      "right": 1500,
+      "far": 578,
+      "near": 769,
+      "path": [],
+      "note": "Follow the garden path east past the reflecting pool to the Crossing Gate. The jetty leads back to the Shore.",
+      "points": [
+        {"id":"grove/jetty","x":242,"y":589,"label":"Return by boat","feature":"groveJetty"},
+        {"id":"grove/mushrooms","x":736,"y":592,"label":"Inspect the mushroom ring","feature":"groveMushrooms"},
+        {"id":"grove/pool","x":1331,"y":589,"label":"Look into the reflecting pool","feature":"grovePool"},
+        {"id":"grove/crossing","x":1490,"y":690,"label":"Follow the path to the Crossing Gate","destination":"crossing"}
+      ]
+    },
+    {
+      "id": "crossing",
+      "world": "crossing",
+      "name": "Crossing Gate",
+      "image": "crossing_gate",
+      "join": "",
+      "start": 0,
+      "width": 1600,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 1600,
+      "zoom": 1.1,
+      "left": 110,
+      "right": 1495,
+      "far": 616,
+      "near": 761,
+      "path": [],
+      "note": "Step through the large gate into Rainbell Reach. The small arch at the west end leads back to Memory Grove.",
+      "points": [
+        {"id":"crossing/exit","x":211,"y":622,"label":"Return to Memory Grove","destination":"grove"},
+        {"id":"crossing/chime","x":663,"y":620,"label":"Ring the brass chime","feature":"crossingChime"},
+        {"id":"crossing/portal","x":1232,"y":621,"label":"Look into the Crossing Gate","feature":"crossingPortal"}
+      ]
+    },
+    {
+      "id": "reach",
+      "world": "reach",
+      "name": "Rainbell Reach",
+      "image": "rainbell_reach",
+      "join": "",
+      "start": 0,
+      "width": 2700,
+      "mirror": false,
+      "source": 1600,
+      "sceneWidth": 2700,
+      "zoom": 1.18,
+      "left": 111,
+      "right": 2600,
+      "far": 618,
+      "near": 778,
+      "path": [],
+      "note": "Follow the river east to the rainbell. The purple gate at the west end leads back to the Between.",
+      "points": [
+        {"id":"reach/exit","x":253,"y":624,"label":"Return through the Crossing Gate","destination":"crossing"},
+        {"id":"reach/lanterns","x":935,"y":622,"label":"Watch the floating lanterns","feature":"reachLanterns"},
+        {"id":"reach/bell","x":1894,"y":623,"label":"Examine the rainbell","feature":"reachBell"},
+        {"id":"reach/overlook","x":2495,"y":617,"label":"Look out from the riverbank","feature":"reachOverlook"}
+      ]
+    },
+    {
+      "id": "lighthouse",
+      "world": "harbour",
+      "name": "The Old Lighthouse",
+      "image": "old_lighthouse",
+      "join": "",
+      "start": 0,
+      "width": 1900,
+      "mirror": true,
+      "source": 1600,
+      "sceneWidth": 5228,
+      "zoom": 1.18,
+      "left": 154.37500000000009,
+      "right": 5124.40625,
+      "far": 755,
+      "near": 808,
+      "entry": {"x":875,"y":783},
+      "path": [],
+      "note": "Follow the headland trail east to Moonwater Harbour and the road back to Moonmart.",
+      "points": [
+        {"id":"lighthouse/sea","x":1379.8750000000002,"y":769,"label":"Watch the sea from the headland","feature":"lighthouseSea"},
+        {"id":"lighthouse/keeper","x":757.6250000000001,"y":769,"label":"Inspect the keeper’s window","feature":"lighthouseWindow"},
+        {"id":"lighthouse/tower","x":414.4375,"y":759,"label":"Look up at the lighthouse lens","feature":"lighthouseTower"}
+      ]
+    },
+    {
+      "id": "coastPath",
+      "world": "harbour",
+      "name": "Coastal footpath",
+      "image": "bellwether_coast_path",
+      "join": "bellwether_headland_join",
+      "start": 1764,
+      "width": 1650,
+      "mirror": false,
+      "source": 1650,
+      "sceneWidth": 5228,
+      "zoom": 1.18,
+      "left": 154.37500000000009,
+      "right": 5124.40625,
+      "path": [
+        {"x":0,"far":739,"near":780},
+        {"x":320,"far":716,"near":775},
+        {"x":680,"far":692,"near":752},
+        {"x":1050,"far":650,"near":718},
+        {"x":1450,"far":642,"near":702},
+        {"x":1650,"far":640,"near":711}
+      ],
+      "points": [{"id":"coastPath/tide","x":2634,"y":690,"label":"Watch the tide below the path","feature":"coastTide"}]
+    },
+    {
+      "id": "wood",
+      "world": "street",
+      "name": "Whisperwood",
+      "image": "whisperwood",
+      "join": "bellwether_woodland_join",
+      "start": 11280,
+      "width": 1900,
+      "mirror": true,
+      "source": 1600,
+      "sceneWidth": 15144,
+      "zoom": 1.18,
+      "left": 159.5,
+      "right": 15049,
+      "entry": {"x":1280,"y":697},
+      "path": [
+        {"x":146,"far":720,"near":751},
+        {"x":336,"far":720,"near":752},
+        {"x":463,"far":684,"near":736},
+        {"x":591,"far":673,"near":733},
+        {"x":762,"far":676,"near":714},
+        {"x":925,"far":684,"near":728},
+        {"x":1090,"far":701,"near":738},
+        {"x":1195,"far":680,"near":723},
+        {"x":1351,"far":649,"near":695},
+        {"x":1510,"far":630,"near":675}
+      ],
+      "note": "Follow the trail from Bellwether Station past the moonflowers and the root shrine to the Old Ruins.",
+      "points": [
+        {"id":"wood/flowers","x":11743.125,"y":686,"label":"Inspect the moonflowers","feature":"woodFlowers"},
+        {"id":"wood/shrine","x":12630.1875,"y":700,"label":"Look at the root shrine","feature":"woodShrine"}
+      ]
+    },
+    {
+      "id": "ruins",
+      "world": "street",
+      "name": "Old Ruins",
+      "image": "bellwether_ruins",
+      "join": "bellwether_ruins_join",
+      "start": 13044,
+      "width": 2100,
+      "mirror": false,
+      "source": 2100,
+      "sceneWidth": 15144,
+      "zoom": 1.18,
+      "left": 159.5,
+      "right": 15049,
+      "far": 669,
+      "near": 769,
+      "entry": {"x":1270,"y":725},
+      "path": [],
+      "note": "The old arch stands at the far end of the forest trail. Follow the trail west to return to town.",
+      "points": [
+        {"id":"ruins/arch","x":14473,"y":685,"label":"Inspect the old stone arch","feature":"ruinsArch"},
+        {"id":"ruins/stone","x":14964,"y":680,"label":"Study the carved crescent","feature":"ruinsStone"}
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": "laneBakery",
+      "title": "The bakery window",
+      "detail": "The baker has left three star buns to cool beside a tray of spirals. The window is still warm.",
+      "image": "inspection_laneBakery_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.85,
+      "accentY": 0.35,
+      "accentWidth": 0.24
+    },
+    {
+      "id": "laneWell",
+      "title": "The crescent well",
+      "detail": "Petals have collected along the inside of the rim. The warm windows across the lane shimmer on the water.",
+      "image": "inspection_laneWell_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.5,
+      "accentY": 0.51,
+      "accentWidth": 0.47
+    },
+    {
+      "id": "laneClocks",
+      "title": "The clockmaker’s window",
+      "detail": "Most of the clocks have stopped at ten past ten. Little stars hang from the brass crescent.",
+      "image": "inspection_laneClocks_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.2,
+      "accentY": 0.24,
+      "accentWidth": 0.28
+    },
+    {
+      "id": "windows",
+      "title": "The Between",
+      "detail": "Broken arches drift over waterfalls that disappear into cloud. The Lastlight follows the old viaduct between the islands.",
+      "image": "inspection_windows_storybook",
+      "accent": "parallax_between_clouds",
+      "effect": "mist",
+      "accentX": 0.65,
+      "accentY": 0.62,
+      "accentWidth": 0.52
+    },
+    {
+      "id": "luggage",
+      "title": "The left luggage",
+      "detail": "Trunks and travelling cases are stacked by the waiting room. Their brass tags still shine, but the writing has faded.",
+      "image": "inspection_luggage_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.88,
+      "accentY": 0.41,
+      "accentWidth": 0.25
+    },
+    {
+      "id": "lantern",
+      "title": "The platform lantern",
+      "detail": "The railway’s crescent is stamped into the brass. This lantern is still lit, even where the line vanishes into fog.",
+      "image": "inspection_lantern_storybook",
+      "accent": "inspection_flame",
+      "effect": "light",
+      "accentX": 0.59,
+      "accentY": 0.45,
+      "accentWidth": 0.06
+    },
+    {
+      "id": "viaduct",
+      "title": "The old viaduct",
+      "detail": "Beyond the last lamp, a footpath branches off the railway and follows the old stone arches into the Driftways.",
+      "image": "inspection_viaduct_storybook",
+      "accent": "parallax_between_clouds",
+      "effect": "mist",
+      "accentX": 0.63,
+      "accentY": 0.62,
+      "accentWidth": 0.77,
+      "action": "Follow the viaduct",
+      "destination": "between"
+    },
+    {
+      "id": "driftBridge",
+      "title": "The Driftways bridge",
+      "detail": "Each arch joins two islands. The oldest stones are worn smooth in the middle, where travellers cross with their lanterns.",
+      "image": "inspection_driftBridge_storybook",
+      "accent": "parallax_between_clouds",
+      "effect": "mist",
+      "accentX": 0.56,
+      "accentY": 0.78,
+      "accentWidth": 0.78
+    },
+    {
+      "id": "driftFalls",
+      "title": "The hanging falls",
+      "detail": "Water spills from a basin beneath the flowering tree. Far below, the spray disappears into pink clouds and rises again as mist.",
+      "image": "inspection_driftFalls_storybook",
+      "accent": "",
+      "effect": "falls",
+      "accentX": 0.66,
+      "accentY": 0.61,
+      "accentWidth": 0.15
+    },
+    {
+      "id": "driftOverlook",
+      "title": "The lantern colonnade",
+      "detail": "Steps behind the columns lead down to the Forgotten Shore. Look for the old boat tied beside the quay.",
+      "image": "inspection_driftOverlook_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.4,
+      "accentY": 0.34,
+      "accentWidth": 0.22,
+      "action": "Take the shore path",
+      "destination": "shore"
+    },
+    {
+      "id": "shoreBoat",
+      "title": "The moored boat",
+      "detail": "The rope is tied in a cleat hitch so the boat can rise with the water. Its bow carries the same crescent as the Lastlight.",
+      "image": "inspection_shoreBoat_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.36,
+      "accentY": 0.87,
+      "accentWidth": 0.62,
+      "action": "Take the boat to Memory Grove",
+      "destination": "grove"
+    },
+    {
+      "id": "groveJetty",
+      "title": "The mossy jetty",
+      "detail": "The lantern at the landing faces the inlet. From here, the lights on the Forgotten Shore mark the way back.",
+      "image": "inspection_groveJetty_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.27,
+      "accentY": 0.46,
+      "accentWidth": 0.42,
+      "action": "Take the boat back",
+      "destination": "shore"
+    },
+    {
+      "id": "groveMushrooms",
+      "title": "The mushroom ring",
+      "detail": "The caps glow brightest under the old roots. A little violet light catches on the petals along the path.",
+      "image": "inspection_groveMushrooms_storybook",
+      "accent": "inspection_petals",
+      "effect": "petals",
+      "accentX": 0.5,
+      "accentY": 0.53,
+      "accentWidth": 0.25
+    },
+    {
+      "id": "grovePool",
+      "title": "The reflecting pool",
+      "detail": "Pink petals drift in the stone basin. A ripple breaks up the reflection, then the branches come back into focus.",
+      "image": "inspection_grovePool_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.55,
+      "accentY": 0.55,
+      "accentWidth": 0.54,
+      "action": "Send a ripple"
+    },
+    {
+      "id": "crossingChime",
+      "title": "The brass chime",
+      "detail": "Pip holds still beside the chime. There’s a tiny crescent worn into the brass where travellers have touched it.",
+      "image": "inspection_crossingChime_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.51,
+      "accentY": 0.44,
+      "accentWidth": 0.17,
+      "action": "Ring the chime"
+    },
+    {
+      "id": "crossingPortal",
+      "title": "The Crossing Gate",
+      "detail": "The stars inside the arch turn in their own sky. Beyond them, paper lanterns drift down a river.",
+      "image": "inspection_crossingPortal_storybook",
+      "accent": "",
+      "effect": "stars",
+      "accentX": 0.5,
+      "accentY": 0.4,
+      "accentWidth": 0.39,
+      "action": "Step through to Rainbell Reach",
+      "destination": "reach"
+    },
+    {
+      "id": "reachLanterns",
+      "title": "The floating lanterns",
+      "detail": "The paper lanterns drift in little circles in the eddies. Damp petals are folded into their bases to keep them afloat.",
+      "image": "inspection_reachLanterns_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.38,
+      "accentY": 0.74,
+      "accentWidth": 0.58
+    },
+    {
+      "id": "reachBell",
+      "title": "The rainbell",
+      "detail": "The bell hangs over the river, beyond the reach of anyone who needs stepping stones. Pip is already leaning toward it.",
+      "image": "inspection_reachBell_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.51,
+      "accentY": 0.42,
+      "accentWidth": 0.23,
+      "action": "Ask Pip to ring it"
+    },
+    {
+      "id": "reachOverlook",
+      "title": "The willow overlook",
+      "detail": "From here you can see the river split around the bell. Listen and you can hear the falls between the notes.",
+      "image": "inspection_reachOverlook_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.61,
+      "accentY": 0.79,
+      "accentWidth": 0.34
+    },
+    {
+      "id": "squareNotice",
+      "title": "The town noticeboard",
+      "detail": "Someone is offering spare flowerpots. A second note says the clock is six minutes fast. Both are pinned with the same brass tack.",
+      "image": "inspection_squareNotice_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.1,
+      "accentY": 0.28,
+      "accentWidth": 0.31
+    },
+    {
+      "id": "squareFountain",
+      "title": "The town fountain",
+      "detail": "The water runs even after the stalls close. Copper coins have settled into the little channels between the stones.",
+      "image": "inspection_fountain_storybook",
+      "accent": "inspection_ripples",
+      "effect": "light",
+      "accentX": 0.51,
+      "accentY": 0.6,
+      "accentWidth": 0.5
+    },
+    {
+      "id": "squareClock",
+      "title": "The clock tower",
+      "detail": "The warm windows belong to the clock keeper’s room. A folded newspaper is waiting on the bench underneath.",
+      "image": "inspection_squareClock_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.52,
+      "accentY": 0.36,
+      "accentWidth": 0.36
+    },
+    {
+      "id": "lighthouseSea",
+      "title": "The headland",
+      "detail": "The tide rolls in below the headland. Moonwater Harbour’s lights are visible just beyond the rocks.",
+      "image": "inspection_lighthouseSea_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.29,
+      "accentY": 0.56,
+      "accentWidth": 0.47
+    },
+    {
+      "id": "lighthouseWindow",
+      "title": "The keeper’s window",
+      "detail": "A lamp burns beside an open logbook. From here the keeper could write down every ship that passed.",
+      "image": "inspection_lighthouseWindow_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.73,
+      "accentY": 0.4,
+      "accentWidth": 0.26
+    },
+    {
+      "id": "lighthouseTower",
+      "title": "The old lens",
+      "detail": "Even with the beacon dark, the glass catches the moon. The tower steps are roped off here.",
+      "image": "inspection_lens_storybook",
+      "accent": "inspection_glint",
+      "effect": "light",
+      "accentX": 0.5,
+      "accentY": 0.46,
+      "accentWidth": 0.38
+    },
+    {
+      "id": "woodFlowers",
+      "title": "Moonflowers",
+      "detail": "The pale flowers open after dark. Small lights drift between the stems along the path.",
+      "image": "inspection_moonflowers_storybook",
+      "accent": "inspection_petals",
+      "effect": "light",
+      "accentX": 0.58,
+      "accentY": 0.51,
+      "accentWidth": 0.38
+    },
+    {
+      "id": "woodShrine",
+      "title": "The root shrine",
+      "detail": "The crescent was carved before the roots grew around it. A shallow bowl catches rain from the canopy.",
+      "image": "inspection_woodShrine_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.51,
+      "accentY": 0.77,
+      "accentWidth": 0.3
+    },
+    {
+      "id": "harbourPier",
+      "title": "The outer quay",
+      "detail": "One boat still has its lamp lit. From the west end of the quay, the footpath climbs to the old lighthouse.",
+      "image": "inspection_harbourPier_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.24,
+      "accentY": 0.65,
+      "accentWidth": 0.38
+    },
+    {
+      "id": "coastTide",
+      "title": "The coastal footpath",
+      "detail": "The tide has fallen far enough to leave the tops of the rocks bare. The next lantern is already lit.",
+      "image": "inspection_coastTide_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.12,
+      "accentY": 0.52,
+      "accentWidth": 0.28
+    },
+    {
+      "id": "homesNote",
+      "title": "The doorstep note",
+      "detail": "‘I left the spare key with Mara, and the rosemary is for anyone who needs it.’ A small bundle sits beside the note.",
+      "image": "inspection_homesNote_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.69,
+      "accentY": 0.12,
+      "accentWidth": 0.38
+    },
+    {
+      "id": "homesGarden",
+      "title": "The shared garden",
+      "detail": "The neighbours have left spare pots beside the bench. Rosemary grows in one, with a little brass label turned toward the street.",
+      "image": "inspection_homesGarden_storybook",
+      "accent": "inspection_petals",
+      "effect": "petals",
+      "accentX": 0.69,
+      "accentY": 0.52,
+      "accentWidth": 0.25
+    },
+    {
+      "id": "riverBridge",
+      "title": "The stone bridge",
+      "detail": "Lanterns line the arches. When the wind drops, their reflections meet under the bridge.",
+      "image": "inspection_riverBridge_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.55,
+      "accentY": 0.82,
+      "accentWidth": 0.64
+    },
+    {
+      "id": "riverLanding",
+      "title": "The river landing",
+      "detail": "A mooring ring is polished bright where the ropes rub. The bottom step disappears under the water.",
+      "image": "inspection_riverLanding_storybook",
+      "accent": "inspection_ripples",
+      "effect": "water",
+      "accentX": 0.51,
+      "accentY": 0.16,
+      "accentWidth": 0.38
+    },
+    {
+      "id": "townTimetable",
+      "title": "The village timetable",
+      "detail": "The first ordinary train leaves at 6:15 AM. A handwritten arrow under the last row points east to the woodland footpath.",
+      "image": "inspection_townTimetable_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.23,
+      "accentY": 0.32,
+      "accentWidth": 0.25
+    },
+    {
+      "id": "stationTrail",
+      "title": "The woodland path",
+      "detail": "The flagstones give way to earth beyond the last platform lamp. A few pale flowers mark the trail into Whisperwood.",
+      "image": "inspection_stationTrail_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.18,
+      "accentY": 0.18,
+      "accentWidth": 0.27
+    },
+    {
+      "id": "ruinsArch",
+      "title": "The old arch",
+      "detail": "The arch survived after the rest of the wall fell. You can still see the marks where people used to measure the height of their children.",
+      "image": "inspection_ruinsArch_storybook",
+      "accent": "inspection_petals",
+      "effect": "petals",
+      "accentX": 0.37,
+      "accentY": 0.43,
+      "accentWidth": 0.24
+    },
+    {
+      "id": "ruinsStone",
+      "title": "The carved crescent",
+      "detail": "It matches the one on the root shrine. Someone has cleared the moss from the carving and tucked a sprig of rosemary beneath it.",
+      "image": "inspection_ruinsStone_storybook",
+      "accent": "",
+      "effect": "light",
+      "accentX": 0.54,
+      "accentY": 0.43,
+      "accentWidth": 0.26
+    }
+  ],
+  "entries": [
+    {
+      "id": "receipt",
+      "title": "The 1974 Receipt",
+      "detail": "23 Oct 1974\nStrawberry milk × 1\nHeld for Pip\nPlease keep the light on\nThat’s my order. Why don’t I remember it?",
+      "image": "inspection_receipt_storybook"
+    },
+    {
+      "id": "ledger",
+      "title": "The Old Ledger",
+      "detail": "Every name here belonged to someone who needed a place to stay.\nFor Pip, the kettle is always warm.",
+      "image": "inspection_ledger_storybook"
+    },
+    {
+      "id": "photograph",
+      "title": "An old shop photograph",
+      "detail": "The awning has changed, but the door still has the same crescent in its glass. On the back, someone wrote, ‘Keep the window seat for Pip.’",
+      "image": "old_shop_photograph"
+    },
+    {
+      "id": "pipMemory",
+      "title": "The Thirteenth Chime",
+      "detail": "I remember the shop now. The bell, the warm bread, and someone saving me a seat. Could we sit there again sometime?\n\nThe bell rings thirteen times. A doorway lights up, and Pip hears a voice on the other side.",
+      "image": "thirteenth_chime"
+    },
+    {
+      "id": "timetable",
+      "title": "The Empty Timetable",
+      "detail": "The Lastlight Express still has departure times. The destinations have faded from the paper.\n\nFor a moment, Pip sees a girl waiting at a station that has vanished. The Conductor asks you to remember what you saw.",
+      "image": "forgotten_station"
+    }
+  ],
+  "actors": [
+    {
+      "id": "player",
+      "clips": [
+        {
+          "name": "Walk · right",
+          "image": "sheet_player_walk_right",
+          "fps": 14,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 317,
+          "frames": [
+            {"x":121,"y":20,"w":180,"h":328,"px":98,"py":324},
+            {"x":463,"y":22,"w":178,"h":326,"px":96,"py":322},
+            {"x":805,"y":21,"w":191,"h":325,"px":96,"py":321},
+            {"x":1146,"y":23,"w":206,"h":325,"px":98,"py":321},
+            {"x":122,"y":381,"w":181,"h":325,"px":98,"py":321},
+            {"x":464,"y":381,"w":178,"h":325,"px":99,"py":321},
+            {"x":805,"y":383,"w":179,"h":323,"px":99,"py":319},
+            {"x":1148,"y":382,"w":210,"h":325,"px":99,"py":321},
+            {"x":122,"y":741,"w":180,"h":326,"px":99,"py":322},
+            {"x":464,"y":743,"w":180,"h":324,"px":99,"py":320},
+            {"x":805,"y":745,"w":191,"h":319,"px":97,"py":315},
+            {"x":1147,"y":746,"w":180,"h":322,"px":99,"py":318}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_player_walk_right",
+          "fps": 14,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 317,
+          "frames": [
+            {"x":121,"y":20,"w":180,"h":328,"px":98,"py":324},
+            {"x":463,"y":22,"w":178,"h":326,"px":96,"py":322},
+            {"x":805,"y":21,"w":191,"h":325,"px":96,"py":321},
+            {"x":1146,"y":23,"w":206,"h":325,"px":98,"py":321},
+            {"x":122,"y":381,"w":181,"h":325,"px":98,"py":321},
+            {"x":464,"y":381,"w":178,"h":325,"px":99,"py":321},
+            {"x":805,"y":383,"w":179,"h":323,"px":99,"py":319},
+            {"x":1148,"y":382,"w":210,"h":325,"px":99,"py":321},
+            {"x":122,"y":741,"w":180,"h":326,"px":99,"py":322},
+            {"x":464,"y":743,"w":180,"h":324,"px":99,"py":320},
+            {"x":805,"y":745,"w":191,"h":319,"px":97,"py":315},
+            {"x":1147,"y":746,"w":180,"h":322,"px":99,"py":318}
+          ]
+        },
+        {
+          "name": "Walk · down",
+          "image": "sheet_player_walk_front",
+          "fps": 14,
+          "loop": true,
+          "facing": "down",
+          "referenceHeight": 359,
+          "frames": [
+            {"x":70,"y":28,"w":174,"h":365,"px":86,"py":361},
+            {"x":387,"y":28,"w":167,"h":368,"px":82,"py":364},
+            {"x":701,"y":28,"w":166,"h":370,"px":81,"py":366},
+            {"x":1019,"y":27,"w":161,"h":371,"px":77,"py":367},
+            {"x":79,"y":446,"w":160,"h":369,"px":76,"py":365},
+            {"x":393,"y":446,"w":159,"h":365,"px":77,"py":361},
+            {"x":706,"y":446,"w":160,"h":362,"px":77,"py":358},
+            {"x":1019,"y":446,"w":162,"h":368,"px":78,"py":364},
+            {"x":75,"y":863,"w":166,"h":367,"px":81,"py":363},
+            {"x":386,"y":863,"w":170,"h":367,"px":84,"py":363},
+            {"x":699,"y":864,"w":171,"h":364,"px":84,"py":360},
+            {"x":1011,"y":863,"w":173,"h":366,"px":85,"py":362}
+          ]
+        },
+        {
+          "name": "Walk · up",
+          "image": "sheet_player_walk_back",
+          "fps": 14,
+          "loop": true,
+          "facing": "up",
+          "referenceHeight": 330,
+          "frames": [
+            {"x":165,"y":14,"w":160,"h":336,"px":82,"py":332},
+            {"x":485,"y":15,"w":159,"h":335,"px":81,"py":331},
+            {"x":808,"y":16,"w":150,"h":334,"px":74,"py":330},
+            {"x":1119,"y":16,"w":159,"h":335,"px":81,"py":331},
+            {"x":171,"y":365,"w":154,"h":338,"px":80,"py":334},
+            {"x":488,"y":365,"w":154,"h":338,"px":80,"py":334},
+            {"x":808,"y":365,"w":166,"h":337,"px":78,"py":333},
+            {"x":1128,"y":364,"w":160,"h":339,"px":75,"py":335},
+            {"x":171,"y":724,"w":166,"h":345,"px":79,"py":341},
+            {"x":487,"y":726,"w":161,"h":339,"px":81,"py":335},
+            {"x":800,"y":726,"w":164,"h":343,"px":86,"py":339},
+            {"x":1124,"y":725,"w":162,"h":340,"px":81,"py":336}
+          ]
+        },
+        {
+          "name": "Walk · down-right",
+          "image": "sheet_player_walk_diagonal_down",
+          "fps": 14,
+          "loop": true,
+          "facing": "down-right",
+          "referenceHeight": 314,
+          "frames": [
+            {"x":108,"y":18,"w":161,"h":327,"px":88,"py":323},
+            {"x":470,"y":18,"w":160,"h":326,"px":87,"py":322},
+            {"x":832,"y":17,"w":167,"h":321,"px":87,"py":317},
+            {"x":1194,"y":17,"w":166,"h":326,"px":86,"py":322},
+            {"x":109,"y":379,"w":160,"h":327,"px":85,"py":323},
+            {"x":470,"y":379,"w":160,"h":322,"px":86,"py":318},
+            {"x":833,"y":380,"w":159,"h":321,"px":88,"py":317},
+            {"x":1193,"y":381,"w":162,"h":323,"px":91,"py":319},
+            {"x":109,"y":744,"w":161,"h":321,"px":92,"py":317},
+            {"x":470,"y":745,"w":162,"h":319,"px":90,"py":315},
+            {"x":832,"y":746,"w":161,"h":320,"px":90,"py":316},
+            {"x":1193,"y":747,"w":162,"h":316,"px":88,"py":312}
+          ]
+        },
+        {
+          "name": "Walk · down-left",
+          "image": "sheet_player_walk_diagonal_down",
+          "fps": 14,
+          "loop": true,
+          "mirror": true,
+          "facing": "down-left",
+          "referenceHeight": 314,
+          "frames": [
+            {"x":108,"y":18,"w":161,"h":327,"px":88,"py":323},
+            {"x":470,"y":18,"w":160,"h":326,"px":87,"py":322},
+            {"x":832,"y":17,"w":167,"h":321,"px":87,"py":317},
+            {"x":1194,"y":17,"w":166,"h":326,"px":86,"py":322},
+            {"x":109,"y":379,"w":160,"h":327,"px":85,"py":323},
+            {"x":470,"y":379,"w":160,"h":322,"px":86,"py":318},
+            {"x":833,"y":380,"w":159,"h":321,"px":88,"py":317},
+            {"x":1193,"y":381,"w":162,"h":323,"px":91,"py":319},
+            {"x":109,"y":744,"w":161,"h":321,"px":92,"py":317},
+            {"x":470,"y":745,"w":162,"h":319,"px":90,"py":315},
+            {"x":832,"y":746,"w":161,"h":320,"px":90,"py":316},
+            {"x":1193,"y":747,"w":162,"h":316,"px":88,"py":312}
+          ]
+        },
+        {
+          "name": "Walk · up-right",
+          "image": "sheet_player_walk_diagonal_up",
+          "fps": 14,
+          "loop": true,
+          "facing": "up-right",
+          "referenceHeight": 355,
+          "frames": [
+            {"x":82,"y":28,"w":175,"h":366,"px":94,"py":362},
+            {"x":396,"y":28,"w":180,"h":366,"px":93,"py":362},
+            {"x":710,"y":28,"w":189,"h":366,"px":97,"py":362},
+            {"x":1024,"y":27,"w":179,"h":368,"px":94,"py":364},
+            {"x":84,"y":446,"w":176,"h":362,"px":93,"py":358},
+            {"x":395,"y":445,"w":183,"h":362,"px":98,"py":358},
+            {"x":710,"y":447,"w":181,"h":364,"px":95,"py":360},
+            {"x":1023,"y":448,"w":173,"h":362,"px":94,"py":358},
+            {"x":82,"y":866,"w":175,"h":363,"px":95,"py":359},
+            {"x":397,"y":866,"w":181,"h":354,"px":94,"py":350},
+            {"x":710,"y":866,"w":176,"h":363,"px":92,"py":359},
+            {"x":1023,"y":866,"w":173,"h":363,"px":91,"py":359}
+          ]
+        },
+        {
+          "name": "Walk · up-left",
+          "image": "sheet_player_walk_diagonal_up",
+          "fps": 14,
+          "loop": true,
+          "mirror": true,
+          "facing": "up-left",
+          "referenceHeight": 355,
+          "frames": [
+            {"x":82,"y":28,"w":175,"h":366,"px":94,"py":362},
+            {"x":396,"y":28,"w":180,"h":366,"px":93,"py":362},
+            {"x":710,"y":28,"w":189,"h":366,"px":97,"py":362},
+            {"x":1024,"y":27,"w":179,"h":368,"px":94,"py":364},
+            {"x":84,"y":446,"w":176,"h":362,"px":93,"py":358},
+            {"x":395,"y":445,"w":183,"h":362,"px":98,"py":358},
+            {"x":710,"y":447,"w":181,"h":364,"px":95,"py":360},
+            {"x":1023,"y":448,"w":173,"h":362,"px":94,"py":358},
+            {"x":82,"y":866,"w":175,"h":363,"px":95,"py":359},
+            {"x":397,"y":866,"w":181,"h":354,"px":94,"py":350},
+            {"x":710,"y":866,"w":176,"h":363,"px":92,"py":359},
+            {"x":1023,"y":866,"w":173,"h":363,"px":91,"py":359}
+          ]
+        },
+        {
+          "name": "Run · right",
+          "image": "sheet_player_run_right",
+          "fps": 18,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 306,
+          "frames": [
+            {"x":114,"y":29,"w":165,"h":314,"px":89,"py":310},
+            {"x":451,"y":30,"w":165,"h":313,"px":88,"py":309},
+            {"x":790,"y":30,"w":167,"h":313,"px":90,"py":309},
+            {"x":1130,"y":30,"w":185,"h":312,"px":92,"py":308},
+            {"x":114,"y":387,"w":179,"h":316,"px":92,"py":312},
+            {"x":454,"y":388,"w":166,"h":315,"px":90,"py":311},
+            {"x":792,"y":389,"w":169,"h":314,"px":91,"py":310},
+            {"x":1130,"y":389,"w":170,"h":314,"px":93,"py":310},
+            {"x":112,"y":749,"w":187,"h":316,"px":93,"py":312},
+            {"x":451,"y":751,"w":167,"h":313,"px":92,"py":309},
+            {"x":790,"y":750,"w":169,"h":315,"px":91,"py":311},
+            {"x":1132,"y":751,"w":166,"h":314,"px":88,"py":310}
+          ]
+        },
+        {
+          "name": "Run · left",
+          "image": "sheet_player_run_right",
+          "fps": 18,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 306,
+          "frames": [
+            {"x":114,"y":29,"w":165,"h":314,"px":89,"py":310},
+            {"x":451,"y":30,"w":165,"h":313,"px":88,"py":309},
+            {"x":790,"y":30,"w":167,"h":313,"px":90,"py":309},
+            {"x":1130,"y":30,"w":185,"h":312,"px":92,"py":308},
+            {"x":114,"y":387,"w":179,"h":316,"px":92,"py":312},
+            {"x":454,"y":388,"w":166,"h":315,"px":90,"py":311},
+            {"x":792,"y":389,"w":169,"h":314,"px":91,"py":310},
+            {"x":1130,"y":389,"w":170,"h":314,"px":93,"py":310},
+            {"x":112,"y":749,"w":187,"h":316,"px":93,"py":312},
+            {"x":451,"y":751,"w":167,"h":313,"px":92,"py":309},
+            {"x":790,"y":750,"w":169,"h":315,"px":91,"py":311},
+            {"x":1132,"y":751,"w":166,"h":314,"px":88,"py":310}
+          ]
+        },
+        {
+          "name": "Run · down",
+          "image": "sheet_player_run_front",
+          "fps": 18,
+          "loop": true,
+          "facing": "down",
+          "referenceHeight": 329,
+          "frames": [
+            {"x":161,"y":10,"w":147,"h":339,"px":74,"py":335},
+            {"x":485,"y":11,"w":154,"h":337,"px":76,"py":333},
+            {"x":808,"y":11,"w":155,"h":337,"px":77,"py":333},
+            {"x":1135,"y":12,"w":154,"h":337,"px":76,"py":333},
+            {"x":164,"y":372,"w":149,"h":336,"px":73,"py":332},
+            {"x":488,"y":372,"w":147,"h":330,"px":77,"py":326},
+            {"x":813,"y":372,"w":149,"h":335,"px":78,"py":331},
+            {"x":1135,"y":372,"w":151,"h":335,"px":79,"py":331},
+            {"x":159,"y":733,"w":153,"h":341,"px":79,"py":337},
+            {"x":489,"y":734,"w":149,"h":339,"px":74,"py":335},
+            {"x":814,"y":734,"w":148,"h":339,"px":75,"py":335},
+            {"x":1138,"y":733,"w":149,"h":340,"px":74,"py":336}
+          ]
+        },
+        {
+          "name": "Run · up",
+          "image": "sheet_player_run_back",
+          "fps": 18,
+          "loop": true,
+          "facing": "up",
+          "referenceHeight": 314,
+          "frames": [
+            {"x":116,"y":24,"w":151,"h":323,"px":73,"py":319},
+            {"x":473,"y":24,"w":148,"h":323,"px":78,"py":319},
+            {"x":837,"y":24,"w":147,"h":323,"px":76,"py":319},
+            {"x":1198,"y":24,"w":147,"h":323,"px":77,"py":319},
+            {"x":112,"y":386,"w":148,"h":321,"px":78,"py":317},
+            {"x":473,"y":386,"w":148,"h":320,"px":79,"py":316},
+            {"x":841,"y":386,"w":143,"h":319,"px":73,"py":315},
+            {"x":1205,"y":387,"w":142,"h":320,"px":71,"py":316},
+            {"x":121,"y":749,"w":140,"h":322,"px":69,"py":318},
+            {"x":481,"y":750,"w":142,"h":320,"px":71,"py":316},
+            {"x":842,"y":750,"w":144,"h":321,"px":71,"py":317},
+            {"x":1199,"y":750,"w":148,"h":322,"px":76,"py":318}
+          ]
+        },
+        {
+          "name": "Run · down-right",
+          "image": "sheet_player_run_diagonal_down",
+          "fps": 18,
+          "loop": true,
+          "facing": "down-right",
+          "referenceHeight": 327,
+          "frames": [
+            {"x":104,"y":10,"w":175,"h":337,"px":93,"py":333},
+            {"x":466,"y":10,"w":176,"h":337,"px":97,"py":333},
+            {"x":828,"y":10,"w":176,"h":337,"px":96,"py":333},
+            {"x":1189,"y":10,"w":177,"h":333,"px":96,"py":329},
+            {"x":92,"y":374,"w":199,"h":335,"px":107,"py":331},
+            {"x":467,"y":375,"w":175,"h":333,"px":96,"py":329},
+            {"x":829,"y":376,"w":174,"h":333,"px":94,"py":329},
+            {"x":1190,"y":375,"w":180,"h":332,"px":96,"py":328},
+            {"x":104,"y":738,"w":176,"h":334,"px":97,"py":330},
+            {"x":467,"y":739,"w":175,"h":322,"px":95,"py":318},
+            {"x":829,"y":737,"w":175,"h":335,"px":94,"py":331},
+            {"x":1189,"y":737,"w":176,"h":335,"px":94,"py":331}
+          ]
+        },
+        {
+          "name": "Run · down-left",
+          "image": "sheet_player_run_diagonal_down",
+          "fps": 18,
+          "loop": true,
+          "mirror": true,
+          "facing": "down-left",
+          "referenceHeight": 327,
+          "frames": [
+            {"x":104,"y":10,"w":175,"h":337,"px":93,"py":333},
+            {"x":466,"y":10,"w":176,"h":337,"px":97,"py":333},
+            {"x":828,"y":10,"w":176,"h":337,"px":96,"py":333},
+            {"x":1189,"y":10,"w":177,"h":333,"px":96,"py":329},
+            {"x":92,"y":374,"w":199,"h":335,"px":107,"py":331},
+            {"x":467,"y":375,"w":175,"h":333,"px":96,"py":329},
+            {"x":829,"y":376,"w":174,"h":333,"px":94,"py":329},
+            {"x":1190,"y":375,"w":180,"h":332,"px":96,"py":328},
+            {"x":104,"y":738,"w":176,"h":334,"px":97,"py":330},
+            {"x":467,"y":739,"w":175,"h":322,"px":95,"py":318},
+            {"x":829,"y":737,"w":175,"h":335,"px":94,"py":331},
+            {"x":1189,"y":737,"w":176,"h":335,"px":94,"py":331}
+          ]
+        },
+        {
+          "name": "Run · up-right",
+          "image": "sheet_player_run_diagonal_up",
+          "fps": 18,
+          "loop": true,
+          "facing": "up-right",
+          "referenceHeight": 305,
+          "frames": [
+            {"x":119,"y":21,"w":165,"h":317,"px":93,"py":313},
+            {"x":479,"y":21,"w":169,"h":317,"px":93,"py":313},
+            {"x":847,"y":21,"w":160,"h":317,"px":84,"py":313},
+            {"x":1191,"y":19,"w":188,"h":296,"px":106,"py":292},
+            {"x":100,"y":382,"w":190,"h":306,"px":113,"py":302},
+            {"x":483,"y":382,"w":165,"h":318,"px":90,"py":314},
+            {"x":847,"y":382,"w":160,"h":318,"px":87,"py":314},
+            {"x":1208,"y":382,"w":161,"h":306,"px":88,"py":302},
+            {"x":118,"y":745,"w":165,"h":303,"px":93,"py":299},
+            {"x":478,"y":746,"w":175,"h":292,"px":93,"py":288},
+            {"x":840,"y":747,"w":168,"h":311,"px":96,"py":307},
+            {"x":1198,"y":748,"w":171,"h":313,"px":100,"py":309}
+          ]
+        },
+        {
+          "name": "Run · up-left",
+          "image": "sheet_player_run_diagonal_up",
+          "fps": 18,
+          "loop": true,
+          "mirror": true,
+          "facing": "up-left",
+          "referenceHeight": 305,
+          "frames": [
+            {"x":119,"y":21,"w":165,"h":317,"px":93,"py":313},
+            {"x":479,"y":21,"w":169,"h":317,"px":93,"py":313},
+            {"x":847,"y":21,"w":160,"h":317,"px":84,"py":313},
+            {"x":1191,"y":19,"w":188,"h":296,"px":106,"py":292},
+            {"x":100,"y":382,"w":190,"h":306,"px":113,"py":302},
+            {"x":483,"y":382,"w":165,"h":318,"px":90,"py":314},
+            {"x":847,"y":382,"w":160,"h":318,"px":87,"py":314},
+            {"x":1208,"y":382,"w":161,"h":306,"px":88,"py":302},
+            {"x":118,"y":745,"w":165,"h":303,"px":93,"py":299},
+            {"x":478,"y":746,"w":175,"h":292,"px":93,"py":288},
+            {"x":840,"y":747,"w":168,"h":311,"px":96,"py":307},
+            {"x":1198,"y":748,"w":171,"h":313,"px":100,"py":309}
+          ]
+        },
+        {
+          "name": "Idle · left",
+          "image": "sheet_player_atlas",
+          "fps": 8,
+          "loop": false,
+          "facing": "left",
+          "referenceHeight": 242,
+          "frames": [{"x":27,"y":54,"w":127,"h":250,"px":53,"py":246}]
+        },
+        {
+          "name": "Carry idle · left",
+          "image": "sheet_player_atlas",
+          "fps": 8,
+          "loop": false,
+          "facing": "left",
+          "referenceHeight": 243,
+          "frames": [{"x":479,"y":54,"w":149,"h":251,"px":60,"py":247}]
+        },
+        {
+          "name": "Idle · right",
+          "image": "sheet_player_atlas",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 246,
+          "frames": [{"x":13,"y":349,"w":126,"h":254,"px":71,"py":250}]
+        },
+        {
+          "name": "Carry idle · right",
+          "image": "sheet_player_atlas",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 247,
+          "frames": [{"x":471,"y":348,"w":148,"h":255,"px":87,"py":251}]
+        },
+        {
+          "name": "Idle · front three-quarter",
+          "image": "sheet_player_atlas",
+          "fps": 8,
+          "loop": false,
+          "facing": "front three-quarter",
+          "referenceHeight": 246,
+          "frames": [{"x":12,"y":653,"w":123,"h":254,"px":70,"py":250}]
+        },
+        {
+          "name": "Carry idle · front three-quarter",
+          "image": "sheet_player_atlas",
+          "fps": 8,
+          "loop": false,
+          "facing": "front three-quarter",
+          "referenceHeight": 246,
+          "frames": [{"x":471,"y":653,"w":143,"h":254,"px":82,"py":250}]
+        },
+        {
+          "name": "Idle · back three-quarter",
+          "image": "sheet_player_atlas",
+          "fps": 8,
+          "loop": false,
+          "facing": "back three-quarter",
+          "referenceHeight": 249,
+          "frames": [{"x":16,"y":956,"w":123,"h":257,"px":70,"py":253}]
+        },
+        {
+          "name": "Carry idle · back three-quarter",
+          "image": "sheet_player_atlas",
+          "fps": 8,
+          "loop": false,
+          "facing": "back three-quarter",
+          "referenceHeight": 247,
+          "frames": [{"x":486,"y":958,"w":135,"h":255,"px":77,"py":251}]
+        },
+        {
+          "name": "Carry walk · right",
+          "image": "sheet_player_carry",
+          "fps": 14,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 304,
+          "frames": [
+            {"x":101,"y":23,"w":177,"h":318,"px":107,"py":314},
+            {"x":463,"y":24,"w":177,"h":314,"px":107,"py":310},
+            {"x":825,"y":25,"w":177,"h":314,"px":107,"py":310},
+            {"x":1187,"y":25,"w":177,"h":314,"px":107,"py":310},
+            {"x":101,"y":388,"w":177,"h":312,"px":108,"py":308},
+            {"x":463,"y":388,"w":177,"h":312,"px":108,"py":308},
+            {"x":825,"y":388,"w":177,"h":312,"px":108,"py":308},
+            {"x":1187,"y":388,"w":177,"h":312,"px":108,"py":308},
+            {"x":102,"y":750,"w":176,"h":312,"px":107,"py":308},
+            {"x":464,"y":751,"w":176,"h":310,"px":107,"py":306},
+            {"x":827,"y":752,"w":175,"h":310,"px":107,"py":306},
+            {"x":1188,"y":752,"w":176,"h":310,"px":108,"py":306}
+          ]
+        },
+        {
+          "name": "Carry walk · left",
+          "image": "sheet_player_carry",
+          "fps": 14,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 304,
+          "frames": [
+            {"x":101,"y":23,"w":177,"h":318,"px":107,"py":314},
+            {"x":463,"y":24,"w":177,"h":314,"px":107,"py":310},
+            {"x":825,"y":25,"w":177,"h":314,"px":107,"py":310},
+            {"x":1187,"y":25,"w":177,"h":314,"px":107,"py":310},
+            {"x":101,"y":388,"w":177,"h":312,"px":108,"py":308},
+            {"x":463,"y":388,"w":177,"h":312,"px":108,"py":308},
+            {"x":825,"y":388,"w":177,"h":312,"px":108,"py":308},
+            {"x":1187,"y":388,"w":177,"h":312,"px":108,"py":308},
+            {"x":102,"y":750,"w":176,"h":312,"px":107,"py":308},
+            {"x":464,"y":751,"w":176,"h":310,"px":107,"py":306},
+            {"x":827,"y":752,"w":175,"h":310,"px":107,"py":306},
+            {"x":1188,"y":752,"w":176,"h":310,"px":108,"py":306}
+          ]
+        },
+        {
+          "name": "Carry walk · down",
+          "image": "sheet_player_carry_front",
+          "fps": 14,
+          "loop": true,
+          "facing": "down",
+          "referenceHeight": 340,
+          "frames": [
+            {"x":107,"y":4,"w":148,"h":349,"px":73,"py":345},
+            {"x":469,"y":4,"w":148,"h":348,"px":73,"py":344},
+            {"x":831,"y":4,"w":148,"h":348,"px":73,"py":344},
+            {"x":1193,"y":4,"w":148,"h":349,"px":72,"py":345},
+            {"x":107,"y":367,"w":148,"h":348,"px":73,"py":344},
+            {"x":469,"y":367,"w":148,"h":346,"px":73,"py":342},
+            {"x":831,"y":367,"w":148,"h":348,"px":72,"py":344},
+            {"x":1193,"y":367,"w":148,"h":348,"px":73,"py":344},
+            {"x":107,"y":729,"w":148,"h":347,"px":73,"py":343},
+            {"x":469,"y":729,"w":148,"h":347,"px":73,"py":343},
+            {"x":831,"y":729,"w":148,"h":347,"px":73,"py":343},
+            {"x":1193,"y":729,"w":148,"h":347,"px":73,"py":343}
+          ]
+        },
+        {
+          "name": "Carry walk · up",
+          "image": "sheet_player_carry_back",
+          "fps": 14,
+          "loop": true,
+          "facing": "up",
+          "referenceHeight": 316,
+          "frames": [
+            {"x":118,"y":20,"w":133,"h":327,"px":67,"py":323},
+            {"x":480,"y":19,"w":133,"h":327,"px":67,"py":323},
+            {"x":842,"y":17,"w":133,"h":329,"px":67,"py":325},
+            {"x":1204,"y":16,"w":133,"h":329,"px":67,"py":325},
+            {"x":118,"y":381,"w":133,"h":325,"px":67,"py":321},
+            {"x":480,"y":385,"w":133,"h":322,"px":67,"py":318},
+            {"x":843,"y":387,"w":132,"h":320,"px":67,"py":316},
+            {"x":1205,"y":388,"w":132,"h":322,"px":67,"py":318},
+            {"x":119,"y":750,"w":133,"h":321,"px":66,"py":317},
+            {"x":481,"y":749,"w":133,"h":315,"px":67,"py":311},
+            {"x":843,"y":749,"w":133,"h":318,"px":66,"py":314},
+            {"x":1205,"y":746,"w":132,"h":324,"px":66,"py":320}
+          ]
+        },
+        {
+          "name": "Carry walk · down-right",
+          "image": "sheet_player_carry_diagonal_down",
+          "fps": 14,
+          "loop": true,
+          "facing": "down-right",
+          "referenceHeight": 321,
+          "frames": [
+            {"x":116,"y":13,"w":185,"h":332,"px":104,"py":328},
+            {"x":458,"y":12,"w":188,"h":333,"px":108,"py":329},
+            {"x":804,"y":13,"w":195,"h":332,"px":112,"py":328},
+            {"x":1153,"y":17,"w":197,"h":328,"px":114,"py":324},
+            {"x":106,"y":379,"w":197,"h":329,"px":117,"py":325},
+            {"x":452,"y":381,"w":190,"h":327,"px":115,"py":323},
+            {"x":800,"y":382,"w":186,"h":325,"px":113,"py":321},
+            {"x":1153,"y":382,"w":192,"h":326,"px":114,"py":322},
+            {"x":114,"y":740,"w":185,"h":333,"px":108,"py":329},
+            {"x":459,"y":740,"w":190,"h":332,"px":111,"py":328},
+            {"x":805,"y":740,"w":198,"h":329,"px":113,"py":325},
+            {"x":1154,"y":743,"w":196,"h":329,"px":115,"py":325}
+          ]
+        },
+        {
+          "name": "Carry walk · down-left",
+          "image": "sheet_player_carry_diagonal_down",
+          "fps": 14,
+          "loop": true,
+          "mirror": true,
+          "facing": "down-left",
+          "referenceHeight": 321,
+          "frames": [
+            {"x":116,"y":13,"w":185,"h":332,"px":104,"py":328},
+            {"x":458,"y":12,"w":188,"h":333,"px":108,"py":329},
+            {"x":804,"y":13,"w":195,"h":332,"px":112,"py":328},
+            {"x":1153,"y":17,"w":197,"h":328,"px":114,"py":324},
+            {"x":106,"y":379,"w":197,"h":329,"px":117,"py":325},
+            {"x":452,"y":381,"w":190,"h":327,"px":115,"py":323},
+            {"x":800,"y":382,"w":186,"h":325,"px":113,"py":321},
+            {"x":1153,"y":382,"w":192,"h":326,"px":114,"py":322},
+            {"x":114,"y":740,"w":185,"h":333,"px":108,"py":329},
+            {"x":459,"y":740,"w":190,"h":332,"px":111,"py":328},
+            {"x":805,"y":740,"w":198,"h":329,"px":113,"py":325},
+            {"x":1154,"y":743,"w":196,"h":329,"px":115,"py":325}
+          ]
+        },
+        {
+          "name": "Carry walk · up-right",
+          "image": "sheet_player_carry_diagonal_up",
+          "fps": 14,
+          "loop": true,
+          "facing": "up-right",
+          "referenceHeight": 320,
+          "frames": [
+            {"x":129,"y":18,"w":173,"h":328,"px":103,"py":324},
+            {"x":468,"y":17,"w":174,"h":329,"px":104,"py":325},
+            {"x":810,"y":17,"w":174,"h":329,"px":104,"py":325},
+            {"x":1154,"y":18,"w":168,"h":328,"px":101,"py":324},
+            {"x":129,"y":380,"w":163,"h":327,"px":99,"py":323},
+            {"x":472,"y":379,"w":163,"h":329,"px":100,"py":325},
+            {"x":816,"y":379,"w":162,"h":329,"px":100,"py":325},
+            {"x":1159,"y":379,"w":160,"h":329,"px":99,"py":325},
+            {"x":130,"y":743,"w":164,"h":326,"px":100,"py":322},
+            {"x":474,"y":744,"w":169,"h":325,"px":103,"py":321},
+            {"x":817,"y":745,"w":174,"h":322,"px":105,"py":318},
+            {"x":1161,"y":744,"w":176,"h":327,"px":105,"py":323}
+          ]
+        },
+        {
+          "name": "Carry walk · up-left",
+          "image": "sheet_player_carry_diagonal_up",
+          "fps": 14,
+          "loop": true,
+          "mirror": true,
+          "facing": "up-left",
+          "referenceHeight": 320,
+          "frames": [
+            {"x":129,"y":18,"w":173,"h":328,"px":103,"py":324},
+            {"x":468,"y":17,"w":174,"h":329,"px":104,"py":325},
+            {"x":810,"y":17,"w":174,"h":329,"px":104,"py":325},
+            {"x":1154,"y":18,"w":168,"h":328,"px":101,"py":324},
+            {"x":129,"y":380,"w":163,"h":327,"px":99,"py":323},
+            {"x":472,"y":379,"w":163,"h":329,"px":100,"py":325},
+            {"x":816,"y":379,"w":162,"h":329,"px":100,"py":325},
+            {"x":1159,"y":379,"w":160,"h":329,"px":99,"py":325},
+            {"x":130,"y":743,"w":164,"h":326,"px":100,"py":322},
+            {"x":474,"y":744,"w":169,"h":325,"px":103,"py":321},
+            {"x":817,"y":745,"w":174,"h":322,"px":105,"py":318},
+            {"x":1161,"y":744,"w":176,"h":327,"px":105,"py":323}
+          ]
+        },
+        {
+          "name": "Idle · down-right",
+          "image": "sheet_player_diagonals",
+          "fps": 8,
+          "loop": false,
+          "facing": "down-right",
+          "referenceHeight": 294,
+          "frames": [{"x":1831,"y":14,"w":148,"h":302,"px":73,"py":298}]
+        },
+        {
+          "name": "Idle · down-left",
+          "image": "sheet_player_diagonals",
+          "fps": 8,
+          "loop": false,
+          "mirror": true,
+          "facing": "down-left",
+          "referenceHeight": 294,
+          "frames": [{"x":1831,"y":14,"w":148,"h":302,"px":73,"py":298}]
+        },
+        {
+          "name": "Idle · up-right",
+          "image": "sheet_player_diagonals",
+          "fps": 8,
+          "loop": false,
+          "facing": "up-right",
+          "referenceHeight": 294,
+          "frames": [{"x":1831,"y":654,"w":141,"h":302,"px":73,"py":298}]
+        },
+        {
+          "name": "Idle · up-left",
+          "image": "sheet_player_diagonals",
+          "fps": 8,
+          "loop": false,
+          "mirror": true,
+          "facing": "up-left",
+          "referenceHeight": 294,
+          "frames": [{"x":1831,"y":654,"w":141,"h":302,"px":73,"py":298}]
+        },
+        {
+          "name": "Wave · left",
+          "image": "sheet_player_gesture",
+          "fps": 10,
+          "loop": false,
+          "facing": "left",
+          "referenceHeight": 154,
+          "frames": [
+            {"x":63,"y":27,"w":82,"h":162,"px":33,"py":157},
+            {"x":256,"y":27,"w":81,"h":162,"px":32,"py":157},
+            {"x":441,"y":27,"w":89,"h":162,"px":39,"py":157},
+            {"x":635,"y":27,"w":86,"h":162,"px":37,"py":157}
+          ]
+        },
+        {
+          "name": "Wave · right",
+          "image": "sheet_player_gesture",
+          "fps": 10,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 153,
+          "frames": [
+            {"x":49,"y":220,"w":81,"h":161,"px":47,"py":156},
+            {"x":241,"y":220,"w":81,"h":161,"px":47,"py":156},
+            {"x":433,"y":220,"w":87,"h":161,"px":47,"py":156},
+            {"x":624,"y":220,"w":83,"h":161,"px":48,"py":156}
+          ]
+        },
+        {
+          "name": "Wave · front",
+          "image": "sheet_player_gesture",
+          "fps": 10,
+          "loop": false,
+          "facing": "front",
+          "referenceHeight": 154,
+          "frames": [
+            {"x":46,"y":411,"w":83,"h":162,"px":50,"py":157},
+            {"x":238,"y":411,"w":90,"h":162,"px":50,"py":157},
+            {"x":430,"y":411,"w":91,"h":162,"px":50,"py":157},
+            {"x":622,"y":411,"w":90,"h":162,"px":50,"py":157}
+          ]
+        },
+        {"name":"Talk pose","image":"sheet_player_talk_pose","fps":12,"loop":false,"referenceHeight":717,"frames":[{"x":50,"y":0,"w":427,"h":724,"px":231,"py":721}]},
+        {
+          "name": "Reach and interact",
+          "image": "sheet_player_shop",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 263,
+          "frames": [
+            {"x":102,"y":657,"w":146,"h":271,"px":79,"py":267},
+            {"x":390,"y":657,"w":159,"h":271,"px":82,"py":267},
+            {"x":704,"y":657,"w":162,"h":271,"px":91,"py":267},
+            {"x":993,"y":657,"w":182,"h":271,"px":104,"py":267},
+            {"x":102,"y":973,"w":185,"h":269,"px":105,"py":265},
+            {"x":390,"y":972,"w":177,"h":270,"px":95,"py":266},
+            {"x":703,"y":972,"w":156,"h":270,"px":85,"py":266},
+            {"x":993,"y":971,"w":148,"h":271,"px":80,"py":267}
+          ]
+        },
+        {
+          "name": "Checkout handoff",
+          "image": "sheet_player_shop",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 260,
+          "frames": [
+            {"x":103,"y":35,"w":145,"h":268,"px":78,"py":264},
+            {"x":392,"y":36,"w":154,"h":267,"px":81,"py":263},
+            {"x":706,"y":36,"w":165,"h":267,"px":91,"py":263},
+            {"x":995,"y":36,"w":188,"h":268,"px":106,"py":264},
+            {"x":102,"y":349,"w":183,"h":268,"px":96,"py":264},
+            {"x":392,"y":349,"w":172,"h":268,"px":89,"py":264},
+            {"x":706,"y":349,"w":152,"h":268,"px":78,"py":264},
+            {"x":993,"y":349,"w":149,"h":269,"px":81,"py":265}
+          ]
+        },
+        {
+          "name": "Stock shelf",
+          "image": "sheet_player_shop",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 263,
+          "frames": [
+            {"x":102,"y":657,"w":146,"h":271,"px":79,"py":267},
+            {"x":390,"y":657,"w":159,"h":271,"px":82,"py":267},
+            {"x":704,"y":657,"w":162,"h":271,"px":91,"py":267},
+            {"x":993,"y":657,"w":182,"h":271,"px":104,"py":267},
+            {"x":102,"y":973,"w":185,"h":269,"px":105,"py":265},
+            {"x":390,"y":972,"w":177,"h":270,"px":95,"py":266},
+            {"x":703,"y":972,"w":156,"h":270,"px":85,"py":266},
+            {"x":993,"y":971,"w":148,"h":271,"px":80,"py":267}
+          ]
+        },
+        {
+          "name": "Pick up from shelf",
+          "image": "sheet_player_shop",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 263,
+          "frames": [
+            {"x":993,"y":971,"w":148,"h":271,"px":80,"py":267},
+            {"x":703,"y":972,"w":156,"h":270,"px":85,"py":266},
+            {"x":390,"y":972,"w":177,"h":270,"px":95,"py":266},
+            {"x":102,"y":973,"w":185,"h":269,"px":105,"py":265},
+            {"x":993,"y":657,"w":182,"h":271,"px":104,"py":267},
+            {"x":704,"y":657,"w":162,"h":271,"px":91,"py":267},
+            {"x":390,"y":657,"w":159,"h":271,"px":82,"py":267},
+            {"x":102,"y":657,"w":146,"h":271,"px":79,"py":267}
+          ]
+        },
+        {
+          "name": "Inspect note",
+          "image": "sheet_player_inspect",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 405,
+          "frames": [
+            {"x":110,"y":16,"w":225,"h":414,"px":119,"py":410},
+            {"x":554,"y":17,"w":224,"h":413,"px":118,"py":409},
+            {"x":997,"y":17,"w":225,"h":413,"px":119,"py":409},
+            {"x":1441,"y":17,"w":224,"h":413,"px":123,"py":409},
+            {"x":110,"y":462,"w":224,"h":412,"px":123,"py":408},
+            {"x":554,"y":462,"w":224,"h":412,"px":123,"py":408},
+            {"x":997,"y":462,"w":225,"h":412,"px":120,"py":408},
+            {"x":1441,"y":462,"w":224,"h":412,"px":119,"py":408}
+          ]
+        },
+        {
+          "name": "Prep and stir",
+          "image": "sheet_player_prep",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 420,
+          "frames": [
+            {"x":128,"y":10,"w":210,"h":428,"px":117,"py":424},
+            {"x":572,"y":10,"w":210,"h":427,"px":117,"py":423},
+            {"x":1015,"y":10,"w":210,"h":428,"px":118,"py":424},
+            {"x":1459,"y":10,"w":210,"h":428,"px":119,"py":424},
+            {"x":129,"y":453,"w":209,"h":428,"px":117,"py":424},
+            {"x":572,"y":454,"w":210,"h":427,"px":117,"py":423},
+            {"x":1015,"y":453,"w":210,"h":428,"px":117,"py":424},
+            {"x":1459,"y":454,"w":210,"h":427,"px":116,"py":423}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miso",
+      "clips": [
+        {
+          "name": "Walk · right",
+          "image": "sheet_miso_walk",
+          "fps": 14,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 225,
+          "frames": [
+            {"x":37,"y":107,"w":370,"h":233,"px":207,"py":229},
+            {"x":478,"y":104,"w":370,"h":235,"px":208,"py":231},
+            {"x":918,"y":106,"w":376,"h":233,"px":203,"py":229},
+            {"x":1361,"y":106,"w":376,"h":233,"px":195,"py":229},
+            {"x":29,"y":553,"w":377,"h":231,"px":196,"py":227},
+            {"x":471,"y":553,"w":379,"h":229,"px":203,"py":225},
+            {"x":921,"y":554,"w":374,"h":230,"px":209,"py":226},
+            {"x":1365,"y":551,"w":374,"h":233,"px":209,"py":229}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_miso_walk",
+          "fps": 14,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 225,
+          "frames": [
+            {"x":37,"y":107,"w":370,"h":233,"px":207,"py":229},
+            {"x":478,"y":104,"w":370,"h":235,"px":208,"py":231},
+            {"x":918,"y":106,"w":376,"h":233,"px":203,"py":229},
+            {"x":1361,"y":106,"w":376,"h":233,"px":195,"py":229},
+            {"x":29,"y":553,"w":377,"h":231,"px":196,"py":227},
+            {"x":471,"y":553,"w":379,"h":229,"px":203,"py":225},
+            {"x":921,"y":554,"w":374,"h":230,"px":209,"py":226},
+            {"x":1365,"y":551,"w":374,"h":233,"px":209,"py":229}
+          ]
+        },
+        {
+          "name": "Sleeping breath",
+          "image": "sheet_miso_rest",
+          "fps": 3,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 215,
+          "frames": [
+            {"x":54,"y":120,"w":382,"h":223,"px":188,"py":219},
+            {"x":497,"y":119,"w":382,"h":224,"px":187,"py":220},
+            {"x":939,"y":120,"w":384,"h":223,"px":186,"py":219},
+            {"x":1384,"y":120,"w":382,"h":223,"px":189,"py":219}
+          ]
+        },
+        {
+          "name": "Sit and flick tail",
+          "image": "sheet_miso_rest",
+          "fps": 5,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 359,
+          "frames": [
+            {"x":96,"y":461,"w":293,"h":367,"px":177,"py":363},
+            {"x":477,"y":460,"w":355,"h":368,"px":240,"py":364},
+            {"x":932,"y":461,"w":344,"h":367,"px":229,"py":363},
+            {"x":1427,"y":461,"w":293,"h":367,"px":177,"py":363}
+          ]
+        },
+        {
+          "name": "Wake and stretch",
+          "image": "sheet_miso_wake",
+          "fps": 10,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 255,
+          "frames": [
+            {"x":73,"y":154,"w":322,"h":190,"px":155,"py":186},
+            {"x":504,"y":126,"w":332,"h":216,"px":170,"py":212},
+            {"x":928,"y":112,"w":344,"h":230,"px":185,"py":226},
+            {"x":1374,"y":79,"w":343,"h":263,"px":199,"py":259},
+            {"x":66,"y":527,"w":345,"h":260,"px":161,"py":256},
+            {"x":495,"y":500,"w":355,"h":290,"px":123,"py":286},
+            {"x":930,"y":513,"w":333,"h":276,"px":156,"py":272},
+            {"x":1347,"y":517,"w":401,"h":272,"px":222,"py":268}
+          ]
+        },
+        {
+          "name": "Curl up",
+          "image": "sheet_miso_wake",
+          "fps": 9,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 255,
+          "frames": [
+            {"x":1347,"y":517,"w":401,"h":272,"px":222,"py":268},
+            {"x":930,"y":513,"w":333,"h":276,"px":156,"py":272},
+            {"x":495,"y":500,"w":355,"h":290,"px":123,"py":286},
+            {"x":66,"y":527,"w":345,"h":260,"px":161,"py":256},
+            {"x":1374,"y":79,"w":343,"h":263,"px":199,"py":259},
+            {"x":928,"y":112,"w":344,"h":230,"px":185,"py":226},
+            {"x":504,"y":126,"w":332,"h":216,"px":170,"py":212},
+            {"x":73,"y":154,"w":322,"h":190,"px":155,"py":186}
+          ]
+        },
+        {
+          "name": "Toy pounce",
+          "image": "sheet_miso_pounce",
+          "fps": 14,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 229,
+          "frames": [
+            {"x":28,"y":162,"w":348,"h":245,"px":193,"py":241},
+            {"x":406,"y":190,"w":354,"h":217,"px":195,"py":213},
+            {"x":807,"y":175,"w":322,"h":230,"px":144,"py":226},
+            {"x":1171,"y":141,"w":331,"h":257,"px":178,"py":259},
+            {"x":14,"y":623,"w":368,"h":224,"px":214,"py":245},
+            {"x":426,"y":644,"w":332,"h":257,"px":148,"py":259},
+            {"x":800,"y":664,"w":330,"h":237,"px":153,"py":233},
+            {"x":1183,"y":681,"w":319,"h":220,"px":160,"py":216}
+          ]
+        },
+        {
+          "name": "Ears perk",
+          "image": "sheet_miso_care",
+          "fps": 10,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 248,
+          "frames": [
+            {"x":65,"y":48,"w":242,"h":235,"px":139,"py":231},
+            {"x":387,"y":28,"w":224,"h":255,"px":136,"py":251},
+            {"x":709,"y":17,"w":221,"h":266,"px":138,"py":262},
+            {"x":1032,"y":26,"w":226,"h":256,"px":138,"py":252}
+          ]
+        },
+        {
+          "name": "Lean into pet or brush",
+          "image": "sheet_miso_care",
+          "fps": 7,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 246,
+          "frames": [
+            {"x":63,"y":319,"w":226,"h":255,"px":140,"py":251},
+            {"x":385,"y":320,"w":233,"h":254,"px":142,"py":250},
+            {"x":707,"y":327,"w":239,"h":247,"px":144,"py":243},
+            {"x":1029,"y":347,"w":242,"h":226,"px":141,"py":222}
+          ]
+        },
+        {
+          "name": "Nibble",
+          "image": "sheet_miso_care",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 230,
+          "frames": [
+            {"x":55,"y":636,"w":231,"h":238,"px":139,"py":234},
+            {"x":377,"y":663,"w":239,"h":209,"px":134,"py":205},
+            {"x":699,"y":666,"w":247,"h":206,"px":133,"py":202},
+            {"x":1022,"y":626,"w":238,"h":246,"px":142,"py":242}
+          ]
+        },
+        {
+          "name": "Paw swipe",
+          "image": "sheet_miso_care",
+          "fps": 10,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 232,
+          "frames": [
+            {"x":19,"y":933,"w":297,"h":238,"px":175,"py":234},
+            {"x":340,"y":931,"w":302,"h":240,"px":177,"py":236},
+            {"x":666,"y":930,"w":298,"h":241,"px":176,"py":237},
+            {"x":990,"y":933,"w":296,"h":238,"px":175,"py":234}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pip",
+      "clips": [
+        {
+          "name": "Hover and drift",
+          "image": "sheet_pip",
+          "fps": 2,
+          "loop": true,
+          "bob": 7,
+          "referenceHeight": 222,
+          "frames": [
+            {"x":69,"y":25,"w":227,"h":239,"px":128,"py":235},
+            {"x":428,"y":21,"w":219,"h":230,"px":123,"py":226},
+            {"x":781,"y":27,"w":222,"h":230,"px":122,"py":226},
+            {"x":1137,"y":36,"w":228,"h":225,"px":123,"py":221}
+          ]
+        },
+        {
+          "name": "Blink and react",
+          "image": "sheet_pip",
+          "fps": 10,
+          "loop": false,
+          "bob": 6,
+          "referenceHeight": 225,
+          "frames": [
+            {"x":69,"y":297,"w":226,"h":238,"px":128,"py":234},
+            {"x":424,"y":296,"w":228,"h":230,"px":128,"py":226},
+            {"x":790,"y":296,"w":237,"h":233,"px":119,"py":229},
+            {"x":1139,"y":296,"w":230,"h":233,"px":121,"py":229}
+          ]
+        },
+        {
+          "name": "Talk",
+          "image": "sheet_pip",
+          "fps": 8,
+          "loop": true,
+          "bob": 6,
+          "referenceHeight": 229,
+          "frames": [
+            {"x":70,"y":568,"w":226,"h":239,"px":128,"py":235},
+            {"x":424,"y":568,"w":230,"h":236,"px":127,"py":232},
+            {"x":777,"y":569,"w":230,"h":237,"px":128,"py":233},
+            {"x":1136,"y":569,"w":229,"h":235,"px":125,"py":231}
+          ]
+        },
+        {
+          "name": "Phase through wall",
+          "image": "sheet_pip_phase",
+          "fps": 12,
+          "loop": false,
+          "bob": 5,
+          "referenceHeight": 341,
+          "frames": [
+            {"x":58,"y":58,"w":317,"h":351,"px":175,"py":347},
+            {"x":521,"y":59,"w":290,"h":352,"px":156,"py":348},
+            {"x":956,"y":59,"w":297,"h":349,"px":161,"py":345},
+            {"x":1385,"y":60,"w":326,"h":331,"px":188,"py":327},
+            {"x":61,"y":498,"w":363,"h":332,"px":218,"py":328},
+            {"x":477,"y":499,"w":401,"h":334,"px":244,"py":330},
+            {"x":953,"y":495,"w":335,"h":351,"px":193,"py":347},
+            {"x":1397,"y":495,"w":309,"h":349,"px":171,"py":345}
+          ]
+        },
+        {
+          "name": "Reflection reveal reaction",
+          "image": "sheet_pip",
+          "fps": 8,
+          "loop": false,
+          "bob": 5,
+          "referenceHeight": 225,
+          "frames": [
+            {"x":69,"y":25,"w":227,"h":239,"px":128,"py":235},
+            {"x":69,"y":297,"w":226,"h":238,"px":128,"py":234},
+            {"x":424,"y":296,"w":228,"h":230,"px":128,"py":226},
+            {"x":790,"y":296,"w":237,"h":233,"px":119,"py":229},
+            {"x":1139,"y":296,"w":230,"h":233,"px":121,"py":229}
+          ]
+        },
+        {
+          "name": "Delighted bounce (existing)",
+          "image": "sheet_pip_cheer",
+          "fps": 7,
+          "loop": false,
+          "bob": 8,
+          "referenceHeight": 154,
+          "frames": [
+            {"x":19,"y":27,"w":144,"h":162,"px":77,"py":157},
+            {"x":217,"y":27,"w":144,"h":162,"px":71,"py":157},
+            {"x":410,"y":27,"w":141,"h":162,"px":70,"py":157},
+            {"x":601,"y":27,"w":143,"h":162,"px":71,"py":157},
+            {"x":26,"y":220,"w":141,"h":161,"px":70,"py":156},
+            {"x":217,"y":220,"w":142,"h":161,"px":71,"py":156},
+            {"x":408,"y":220,"w":145,"h":161,"px":72,"py":156},
+            {"x":599,"y":220,"w":142,"h":161,"px":73,"py":156}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ordinary",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_generic_customer_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 688,
+          "frames": [{"x":181,"y":14,"w":276,"h":696,"px":140,"py":692}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_shopper",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 403,
+          "frames": [
+            {"x":148,"y":14,"w":131,"h":416,"px":65,"py":412},
+            {"x":566,"y":16,"w":179,"h":413,"px":91,"py":409},
+            {"x":1009,"y":18,"w":218,"h":409,"px":97,"py":405},
+            {"x":1439,"y":18,"w":238,"h":405,"px":113,"py":401},
+            {"x":123,"y":462,"w":203,"h":410,"px":98,"py":406},
+            {"x":579,"y":462,"w":169,"h":411,"px":80,"py":407},
+            {"x":1020,"y":462,"w":164,"h":409,"px":79,"py":405},
+            {"x":1471,"y":460,"w":145,"h":413,"px":75,"py":409}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_shopper",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 403,
+          "frames": [
+            {"x":148,"y":14,"w":131,"h":416,"px":65,"py":412},
+            {"x":566,"y":16,"w":179,"h":413,"px":91,"py":409},
+            {"x":1009,"y":18,"w":218,"h":409,"px":97,"py":405},
+            {"x":1439,"y":18,"w":238,"h":405,"px":113,"py":401},
+            {"x":123,"y":462,"w":203,"h":410,"px":98,"py":406},
+            {"x":579,"y":462,"w":169,"h":411,"px":80,"py":407},
+            {"x":1020,"y":462,"w":164,"h":409,"px":79,"py":405},
+            {"x":1471,"y":460,"w":145,"h":413,"px":75,"py":409}
+          ]
+        },
+        {
+          "name": "Browse",
+          "image": "sheet_shopper_browse",
+          "fps": 6,
+          "loop": false,
+          "referenceHeight": 417,
+          "frames": [
+            {"x":143,"y":14,"w":159,"h":423,"px":79,"py":419},
+            {"x":586,"y":14,"w":172,"h":423,"px":80,"py":419},
+            {"x":1028,"y":11,"w":167,"h":426,"px":80,"py":422},
+            {"x":1464,"y":12,"w":200,"h":425,"px":85,"py":421}
+          ]
+        },
+        {
+          "name": "Wait in queue",
+          "image": "sheet_shopper_browse",
+          "fps": 5,
+          "loop": true,
+          "referenceHeight": 414,
+          "frames": [
+            {"x":144,"y":459,"w":165,"h":422,"px":78,"py":418},
+            {"x":585,"y":460,"w":166,"h":421,"px":75,"py":417},
+            {"x":1031,"y":457,"w":165,"h":424,"px":79,"py":420},
+            {"x":1474,"y":460,"w":167,"h":421,"px":79,"py":417}
+          ]
+        },
+        {
+          "name": "Receive bag",
+          "image": "sheet_shopper_handoff_new",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 394,
+          "frames": [
+            {"x":151,"y":16,"w":144,"h":406,"px":74,"py":402},
+            {"x":589,"y":15,"w":164,"h":407,"px":78,"py":403},
+            {"x":1027,"y":20,"w":218,"h":402,"px":90,"py":398},
+            {"x":1470,"y":20,"w":171,"h":402,"px":86,"py":398},
+            {"x":146,"y":464,"w":157,"h":402,"px":80,"py":398},
+            {"x":588,"y":464,"w":155,"h":402,"px":81,"py":398},
+            {"x":1031,"y":464,"w":157,"h":403,"px":79,"py":399},
+            {"x":1474,"y":464,"w":159,"h":402,"px":80,"py":398}
+          ]
+        },
+        {
+          "name": "Carry walk · right",
+          "image": "sheet_shopper_carry",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 405,
+          "frames": [
+            {"x":140,"y":11,"w":165,"h":415,"px":84,"py":411},
+            {"x":582,"y":12,"w":168,"h":413,"px":85,"py":409},
+            {"x":1019,"y":13,"w":181,"h":413,"px":91,"py":409},
+            {"x":1457,"y":15,"w":190,"h":411,"px":96,"py":407},
+            {"x":128,"y":461,"w":182,"h":414,"px":95,"py":410},
+            {"x":566,"y":462,"w":221,"h":406,"px":102,"py":402},
+            {"x":1012,"y":465,"w":199,"h":407,"px":101,"py":403},
+            {"x":1469,"y":464,"w":172,"h":409,"px":89,"py":405}
+          ]
+        },
+        {
+          "name": "Carry walk · left",
+          "image": "sheet_shopper_carry",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 405,
+          "frames": [
+            {"x":140,"y":11,"w":165,"h":415,"px":84,"py":411},
+            {"x":582,"y":12,"w":168,"h":413,"px":85,"py":409},
+            {"x":1019,"y":13,"w":181,"h":413,"px":91,"py":409},
+            {"x":1457,"y":15,"w":190,"h":411,"px":96,"py":407},
+            {"x":128,"y":461,"w":182,"h":414,"px":95,"py":410},
+            {"x":566,"y":462,"w":221,"h":406,"px":102,"py":402},
+            {"x":1012,"y":465,"w":199,"h":407,"px":101,"py":403},
+            {"x":1469,"y":464,"w":172,"h":409,"px":89,"py":405}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agnes",
+      "clips": [
+        {"name":"Idle pose","image":"sheet_agnes_atlas","fps":12,"loop":false,"referenceHeight":652,"frames":[{"x":115,"y":34,"w":313,"h":660,"px":170,"py":656}]},
+        {
+          "name": "Walk · right",
+          "image": "sheet_agnes",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 197,
+          "frames": [
+            {"x":166,"y":13,"w":133,"h":207,"px":59,"py":203},
+            {"x":610,"y":14,"w":121,"h":204,"px":57,"py":200},
+            {"x":1058,"y":12,"w":108,"h":207,"px":53,"py":203},
+            {"x":1501,"y":11,"w":110,"h":208,"px":57,"py":204},
+            {"x":167,"y":234,"w":134,"h":205,"px":58,"py":201},
+            {"x":613,"y":234,"w":113,"h":203,"px":54,"py":199},
+            {"x":1058,"y":234,"w":106,"h":205,"px":52,"py":201},
+            {"x":1501,"y":233,"w":110,"h":205,"px":56,"py":201}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_agnes",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 197,
+          "frames": [
+            {"x":166,"y":13,"w":133,"h":207,"px":59,"py":203},
+            {"x":610,"y":14,"w":121,"h":204,"px":57,"py":200},
+            {"x":1058,"y":12,"w":108,"h":207,"px":53,"py":203},
+            {"x":1501,"y":11,"w":110,"h":208,"px":57,"py":204},
+            {"x":167,"y":234,"w":134,"h":205,"px":58,"py":201},
+            {"x":613,"y":234,"w":113,"h":203,"px":54,"py":199},
+            {"x":1058,"y":234,"w":106,"h":205,"px":52,"py":201},
+            {"x":1501,"y":233,"w":110,"h":205,"px":56,"py":201}
+          ]
+        },
+        {"name":"Talk pose","image":"sheet_agnes_talk_pose","fps":12,"loop":false,"referenceHeight":666,"frames":[{"x":95,"y":20,"w":348,"h":674,"px":178,"py":670}]},
+        {
+          "name": "Greet with a wave",
+          "image": "sheet_agnes",
+          "fps": 12,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 196,
+          "frames": [
+            {"x":170,"y":455,"w":106,"h":204,"px":55,"py":200},
+            {"x":614,"y":455,"w":115,"h":204,"px":57,"py":200},
+            {"x":1058,"y":455,"w":114,"h":204,"px":59,"py":200},
+            {"x":1501,"y":455,"w":117,"h":204,"px":61,"py":200},
+            {"x":171,"y":677,"w":121,"h":202,"px":61,"py":198},
+            {"x":614,"y":677,"w":117,"h":202,"px":60,"py":198},
+            {"x":1058,"y":677,"w":113,"h":202,"px":56,"py":198},
+            {"x":1501,"y":677,"w":105,"h":202,"px":54,"py":198}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fern",
+      "clips": [
+        {"name":"Idle pose","image":"sheet_fern_atlas","fps":12,"loop":false,"referenceHeight":698,"frames":[{"x":120,"y":8,"w":322,"h":706,"px":147,"py":702}]},
+        {
+          "name": "Walk · right",
+          "image": "sheet_fern",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 224,
+          "frames": [
+            {"x":140,"y":10,"w":138,"h":235,"px":57,"py":231},
+            {"x":526,"y":14,"w":120,"h":230,"px":53,"py":226},
+            {"x":916,"y":15,"w":106,"h":229,"px":48,"py":225},
+            {"x":1300,"y":10,"w":111,"h":234,"px":50,"py":230},
+            {"x":141,"y":266,"w":140,"h":232,"px":59,"py":228},
+            {"x":530,"y":269,"w":111,"h":229,"px":50,"py":225},
+            {"x":916,"y":269,"w":107,"h":230,"px":48,"py":226},
+            {"x":1300,"y":265,"w":112,"h":233,"px":49,"py":229}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_fern",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 224,
+          "frames": [
+            {"x":140,"y":10,"w":138,"h":235,"px":57,"py":231},
+            {"x":526,"y":14,"w":120,"h":230,"px":53,"py":226},
+            {"x":916,"y":15,"w":106,"h":229,"px":48,"py":225},
+            {"x":1300,"y":10,"w":111,"h":234,"px":50,"py":230},
+            {"x":141,"y":266,"w":140,"h":232,"px":59,"py":228},
+            {"x":530,"y":269,"w":111,"h":229,"px":50,"py":225},
+            {"x":916,"y":269,"w":107,"h":230,"px":48,"py":226},
+            {"x":1300,"y":265,"w":112,"h":233,"px":49,"py":229}
+          ]
+        },
+        {"name":"Talk pose","image":"sheet_fern_atlas","fps":12,"loop":false,"referenceHeight":698,"frames":[{"x":1713,"y":8,"w":387,"h":706,"px":170,"py":702}]},
+        {
+          "name": "Inspect seedling",
+          "image": "sheet_fern",
+          "fps": 12,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 224,
+          "frames": [
+            {"x":141,"y":519,"w":114,"h":237,"px":54,"py":233},
+            {"x":525,"y":524,"w":116,"h":232,"px":53,"py":228},
+            {"x":901,"y":529,"w":126,"h":227,"px":61,"py":223},
+            {"x":1270,"y":540,"w":136,"h":216,"px":70,"py":212},
+            {"x":121,"y":795,"w":133,"h":217,"px":67,"py":213},
+            {"x":518,"y":787,"w":120,"h":225,"px":57,"py":221},
+            {"x":907,"y":778,"w":114,"h":234,"px":53,"py":230},
+            {"x":1292,"y":775,"w":113,"h":237,"px":53,"py":233}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lucien",
+      "clips": [
+        {"name":"Idle pose","image":"sheet_lucien_atlas","fps":12,"loop":false,"referenceHeight":704,"frames":[{"x":117,"y":9,"w":264,"h":712,"px":133,"py":708}]},
+        {
+          "name": "Walk · right",
+          "image": "sheet_lucien",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 219,
+          "frames": [
+            {"x":178,"y":22,"w":138,"h":228,"px":64,"py":224},
+            {"x":534,"y":28,"w":123,"h":221,"px":59,"py":217},
+            {"x":897,"y":27,"w":102,"h":222,"px":58,"py":218},
+            {"x":1256,"y":17,"w":98,"h":232,"px":50,"py":228},
+            {"x":181,"y":272,"w":144,"h":227,"px":71,"py":223},
+            {"x":543,"y":278,"w":109,"h":221,"px":61,"py":217},
+            {"x":908,"y":277,"w":98,"h":222,"px":51,"py":218},
+            {"x":1258,"y":268,"w":102,"h":231,"px":56,"py":227}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_lucien",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 219,
+          "frames": [
+            {"x":178,"y":22,"w":138,"h":228,"px":64,"py":224},
+            {"x":534,"y":28,"w":123,"h":221,"px":59,"py":217},
+            {"x":897,"y":27,"w":102,"h":222,"px":58,"py":218},
+            {"x":1256,"y":17,"w":98,"h":232,"px":50,"py":228},
+            {"x":181,"y":272,"w":144,"h":227,"px":71,"py":223},
+            {"x":543,"y":278,"w":109,"h":221,"px":61,"py":217},
+            {"x":908,"y":277,"w":98,"h":222,"px":51,"py":218},
+            {"x":1258,"y":268,"w":102,"h":231,"px":56,"py":227}
+          ]
+        },
+        {"name":"Talk pose","image":"sheet_lucien_atlas","fps":12,"loop":false,"referenceHeight":705,"frames":[{"x":1726,"y":9,"w":340,"h":713,"px":143,"py":709}]},
+        {
+          "name": "Turn a page",
+          "image": "sheet_lucien",
+          "fps": 12,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 222,
+          "frames": [
+            {"x":167,"y":523,"w":85,"h":233,"px":41,"py":229},
+            {"x":536,"y":524,"w":95,"h":232,"px":45,"py":228},
+            {"x":903,"y":526,"w":102,"h":230,"px":46,"py":226},
+            {"x":1270,"y":525,"w":101,"h":232,"px":47,"py":228},
+            {"x":167,"y":783,"w":101,"h":229,"px":46,"py":225},
+            {"x":535,"y":783,"w":100,"h":229,"px":45,"py":225},
+            {"x":903,"y":785,"w":101,"h":227,"px":46,"py":223},
+            {"x":1273,"y":785,"w":97,"h":227,"px":44,"py":223}
+          ]
+        },
+        {
+          "name": "Sip tea",
+          "image": "sheet_lucien_sip",
+          "fps": 12,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 395,
+          "frames": [
+            {"x":151,"y":10,"w":150,"h":403,"px":73,"py":399},
+            {"x":594,"y":9,"w":150,"h":404,"px":74,"py":400},
+            {"x":1038,"y":10,"w":150,"h":403,"px":73,"py":399},
+            {"x":1482,"y":9,"w":149,"h":404,"px":72,"py":400},
+            {"x":151,"y":454,"w":150,"h":402,"px":73,"py":398},
+            {"x":594,"y":454,"w":150,"h":402,"px":74,"py":398},
+            {"x":1038,"y":454,"w":150,"h":402,"px":74,"py":398},
+            {"x":1482,"y":454,"w":149,"h":402,"px":73,"py":398}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wren",
+      "clips": [
+        {"name":"Idle pose","image":"sheet_wren_atlas","fps":12,"loop":false,"referenceHeight":696,"frames":[{"x":117,"y":9,"w":310,"h":704,"px":162,"py":700}]},
+        {
+          "name": "Walk · right",
+          "image": "sheet_wren",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 180,
+          "frames": [
+            {"x":212,"y":8,"w":112,"h":190,"px":49,"py":187},
+            {"x":709,"y":11,"w":103,"h":187,"px":50,"py":183},
+            {"x":1204,"y":7,"w":104,"h":191,"px":53,"py":187},
+            {"x":1705,"y":5,"w":99,"h":193,"px":49,"py":189},
+            {"x":211,"y":203,"w":120,"h":188,"px":57,"py":184},
+            {"x":716,"y":205,"w":95,"h":186,"px":48,"py":182},
+            {"x":1213,"y":207,"w":94,"h":184,"px":46,"py":180},
+            {"x":1710,"y":206,"w":95,"h":185,"px":47,"py":181}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_wren",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 180,
+          "frames": [
+            {"x":212,"y":8,"w":112,"h":190,"px":49,"py":187},
+            {"x":709,"y":11,"w":103,"h":187,"px":50,"py":183},
+            {"x":1204,"y":7,"w":104,"h":191,"px":53,"py":187},
+            {"x":1705,"y":5,"w":99,"h":193,"px":49,"py":189},
+            {"x":211,"y":203,"w":120,"h":188,"px":57,"py":184},
+            {"x":716,"y":205,"w":95,"h":186,"px":48,"py":182},
+            {"x":1213,"y":207,"w":94,"h":184,"px":46,"py":180},
+            {"x":1710,"y":206,"w":95,"h":185,"px":47,"py":181}
+          ]
+        },
+        {"name":"Talk pose","image":"sheet_wren_atlas","fps":12,"loop":false,"referenceHeight":693,"frames":[{"x":1726,"y":12,"w":382,"h":701,"px":187,"py":697}]},
+        {
+          "name": "Inspect herb and cast",
+          "image": "sheet_wren",
+          "fps": 12,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 180,
+          "frames": [
+            {"x":215,"y":406,"w":101,"h":188,"px":48,"py":184},
+            {"x":708,"y":406,"w":100,"h":188,"px":54,"py":184},
+            {"x":1201,"y":406,"w":101,"h":188,"px":56,"py":184},
+            {"x":1694,"y":405,"w":123,"h":189,"px":59,"py":185},
+            {"x":207,"y":603,"w":126,"h":185,"px":60,"py":181},
+            {"x":703,"y":603,"w":132,"h":185,"px":60,"py":181},
+            {"x":1199,"y":602,"w":121,"h":186,"px":56,"py":182},
+            {"x":1700,"y":602,"w":106,"h":186,"px":49,"py":182}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conductor",
+      "clips": [
+        {"name":"Idle pose","image":"sheet_conductor_atlas","fps":12,"loop":false,"referenceHeight":700,"frames":[{"x":124,"y":8,"w":299,"h":708,"px":158,"py":704}]},
+        {
+          "name": "Walk · right",
+          "image": "sheet_conductor",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 235,
+          "frames": [
+            {"x":116,"y":7,"w":163,"h":245,"px":87,"py":241},
+            {"x":506,"y":8,"w":140,"h":242,"px":80,"py":238},
+            {"x":910,"y":7,"w":101,"h":243,"px":58,"py":239},
+            {"x":1294,"y":5,"w":117,"h":245,"px":62,"py":241},
+            {"x":129,"y":263,"w":154,"h":241,"px":75,"py":237},
+            {"x":526,"y":263,"w":120,"h":241,"px":64,"py":237},
+            {"x":913,"y":262,"w":97,"h":242,"px":57,"py":238},
+            {"x":1298,"y":259,"w":108,"h":245,"px":56,"py":241}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_conductor",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 235,
+          "frames": [
+            {"x":116,"y":7,"w":163,"h":245,"px":87,"py":241},
+            {"x":506,"y":8,"w":140,"h":242,"px":80,"py":238},
+            {"x":910,"y":7,"w":101,"h":243,"px":58,"py":239},
+            {"x":1294,"y":5,"w":117,"h":245,"px":62,"py":241},
+            {"x":129,"y":263,"w":154,"h":241,"px":75,"py":237},
+            {"x":526,"y":263,"w":120,"h":241,"px":64,"py":237},
+            {"x":913,"y":262,"w":97,"h":242,"px":57,"py":238},
+            {"x":1298,"y":259,"w":108,"h":245,"px":56,"py":241}
+          ]
+        },
+        {
+          "name": "Talk pose",
+          "image": "sheet_conductor_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 677,
+          "frames": [{"x":1124,"y":31,"w":486,"h":685,"px":209,"py":681}]
+        },
+        {
+          "name": "Offer a ticket",
+          "image": "sheet_conductor",
+          "fps": 12,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 232,
+          "frames": [
+            {"x":140,"y":519,"w":104,"h":239,"px":54,"py":235},
+            {"x":525,"y":518,"w":127,"h":240,"px":58,"py":236},
+            {"x":908,"y":518,"w":117,"h":240,"px":58,"py":236},
+            {"x":1292,"y":517,"w":155,"h":241,"px":65,"py":237},
+            {"x":141,"y":774,"w":157,"h":240,"px":65,"py":236},
+            {"x":525,"y":774,"w":149,"h":240,"px":63,"py":236},
+            {"x":912,"y":775,"w":124,"h":239,"px":56,"py":235},
+            {"x":1293,"y":775,"w":105,"h":238,"px":54,"py":234}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elias",
+      "clips": [
+        {"name":"Idle pose","image":"sheet_elias_atlas","fps":12,"loop":false,"referenceHeight":700,"frames":[{"x":73,"y":9,"w":357,"h":708,"px":160,"py":704}]},
+        {
+          "name": "Walk · right",
+          "image": "sheet_elias",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 276,
+          "frames": [
+            {"x":106,"y":6,"w":129,"h":284,"px":57,"py":280},
+            {"x":408,"y":8,"w":144,"h":282,"px":68,"py":278},
+            {"x":698,"y":9,"w":183,"h":279,"px":90,"py":275},
+            {"x":1033,"y":7,"w":143,"h":283,"px":73,"py":279},
+            {"x":100,"y":318,"w":132,"h":285,"px":62,"py":281},
+            {"x":409,"y":318,"w":159,"h":284,"px":71,"py":280},
+            {"x":738,"y":320,"w":125,"h":283,"px":57,"py":279},
+            {"x":1051,"y":318,"w":131,"h":284,"px":60,"py":280}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_elias",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 276,
+          "frames": [
+            {"x":106,"y":6,"w":129,"h":284,"px":57,"py":280},
+            {"x":408,"y":8,"w":144,"h":282,"px":68,"py":278},
+            {"x":698,"y":9,"w":183,"h":279,"px":90,"py":275},
+            {"x":1033,"y":7,"w":143,"h":283,"px":73,"py":279},
+            {"x":100,"y":318,"w":132,"h":285,"px":62,"py":281},
+            {"x":409,"y":318,"w":159,"h":284,"px":71,"py":280},
+            {"x":738,"y":320,"w":125,"h":283,"px":57,"py":279},
+            {"x":1051,"y":318,"w":131,"h":284,"px":60,"py":280}
+          ]
+        },
+        {"name":"Talk pose","image":"sheet_elias_atlas","fps":12,"loop":false,"referenceHeight":707,"frames":[{"x":1621,"y":2,"w":510,"h":715,"px":191,"py":711}]},
+        {
+          "name": "Inspect the lighthouse lens",
+          "image": "sheet_elias",
+          "fps": 12,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 276,
+          "frames": [
+            {"x":107,"y":628,"w":135,"h":287,"px":62,"py":283},
+            {"x":407,"y":631,"w":146,"h":284,"px":70,"py":280},
+            {"x":710,"y":636,"w":158,"h":279,"px":78,"py":275},
+            {"x":1016,"y":643,"w":173,"h":272,"px":85,"py":268},
+            {"x":71,"y":958,"w":178,"h":272,"px":85,"py":268},
+            {"x":394,"y":947,"w":159,"h":283,"px":81,"py":279},
+            {"x":725,"y":944,"w":142,"h":286,"px":67,"py":282},
+            {"x":1048,"y":942,"w":134,"h":287,"px":61,"py":283}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mara",
+      "clips": [
+        {"name":"Idle pose","image":"sheet_mara_atlas","fps":12,"loop":false,"referenceHeight":683,"frames":[{"x":91,"y":12,"w":337,"h":691,"px":178,"py":687}]},
+        {
+          "name": "Walk · right",
+          "image": "sheet_mara",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 228,
+          "frames": [
+            {"x":117,"y":8,"w":156,"h":238,"px":81,"py":234},
+            {"x":506,"y":13,"w":139,"h":232,"px":75,"py":228},
+            {"x":913,"y":10,"w":100,"h":236,"px":52,"py":232},
+            {"x":1297,"y":8,"w":114,"h":239,"px":55,"py":235},
+            {"x":123,"y":263,"w":166,"h":237,"px":77,"py":233},
+            {"x":515,"y":269,"w":126,"h":229,"px":67,"py":225},
+            {"x":914,"y":264,"w":105,"h":236,"px":55,"py":232},
+            {"x":1297,"y":264,"w":112,"h":235,"px":56,"py":231}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_mara",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 228,
+          "frames": [
+            {"x":117,"y":8,"w":156,"h":238,"px":81,"py":234},
+            {"x":506,"y":13,"w":139,"h":232,"px":75,"py":228},
+            {"x":913,"y":10,"w":100,"h":236,"px":52,"py":232},
+            {"x":1297,"y":8,"w":114,"h":239,"px":55,"py":235},
+            {"x":123,"y":263,"w":166,"h":237,"px":77,"py":233},
+            {"x":515,"y":269,"w":126,"h":229,"px":67,"py":225},
+            {"x":914,"y":264,"w":105,"h":236,"px":55,"py":232},
+            {"x":1297,"y":264,"w":112,"h":235,"px":56,"py":231}
+          ]
+        },
+        {"name":"Talk pose","image":"sheet_mara_atlas","fps":12,"loop":false,"referenceHeight":679,"frames":[{"x":1678,"y":19,"w":416,"h":687,"px":186,"py":683}]},
+        {
+          "name": "Hand over a letter",
+          "image": "sheet_mara",
+          "fps": 12,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 227,
+          "frames": [
+            {"x":130,"y":519,"w":118,"h":237,"px":64,"py":233},
+            {"x":519,"y":521,"w":114,"h":235,"px":63,"py":231},
+            {"x":904,"y":520,"w":116,"h":236,"px":65,"py":232},
+            {"x":1287,"y":521,"w":148,"h":236,"px":68,"py":232},
+            {"x":135,"y":779,"w":163,"h":233,"px":72,"py":229},
+            {"x":520,"y":779,"w":174,"h":234,"px":75,"py":230},
+            {"x":905,"y":781,"w":190,"h":231,"px":78,"py":227},
+            {"x":1289,"y":779,"w":196,"h":233,"px":80,"py":229}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "osric",
+      "clips": [
+        {"name":"Idle pose","image":"sheet_osric_atlas","fps":12,"loop":false,"referenceHeight":691,"frames":[{"x":123,"y":13,"w":306,"h":699,"px":163,"py":695}]},
+        {
+          "name": "Walk · right",
+          "image": "sheet_osric",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 235,
+          "frames": [
+            {"x":135,"y":8,"w":150,"h":245,"px":65,"py":241},
+            {"x":518,"y":13,"w":130,"h":240,"px":60,"py":236},
+            {"x":909,"y":22,"w":120,"h":231,"px":52,"py":227},
+            {"x":1278,"y":8,"w":128,"h":243,"px":65,"py":239},
+            {"x":123,"y":263,"w":168,"h":244,"px":84,"py":240},
+            {"x":519,"y":273,"w":126,"h":234,"px":63,"py":230},
+            {"x":905,"y":270,"w":120,"h":237,"px":56,"py":233},
+            {"x":1290,"y":259,"w":119,"h":246,"px":57,"py":242}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_osric",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 235,
+          "frames": [
+            {"x":135,"y":8,"w":150,"h":245,"px":65,"py":241},
+            {"x":518,"y":13,"w":130,"h":240,"px":60,"py":236},
+            {"x":909,"y":22,"w":120,"h":231,"px":52,"py":227},
+            {"x":1278,"y":8,"w":128,"h":243,"px":65,"py":239},
+            {"x":123,"y":263,"w":168,"h":244,"px":84,"py":240},
+            {"x":519,"y":273,"w":126,"h":234,"px":63,"py":230},
+            {"x":905,"y":270,"w":120,"h":237,"px":56,"py":233},
+            {"x":1290,"y":259,"w":119,"h":246,"px":57,"py":242}
+          ]
+        },
+        {"name":"Talk pose","image":"sheet_osric_atlas","fps":12,"loop":false,"referenceHeight":691,"frames":[{"x":1680,"y":13,"w":423,"h":699,"px":192,"py":695}]},
+        {
+          "name": "Recognize the ticket",
+          "image": "sheet_osric",
+          "fps": 12,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 237,
+          "frames": [
+            {"x":140,"y":518,"w":120,"h":244,"px":60,"py":240},
+            {"x":524,"y":521,"w":118,"h":241,"px":59,"py":237},
+            {"x":907,"y":524,"w":116,"h":238,"px":59,"py":234},
+            {"x":1291,"y":518,"w":112,"h":244,"px":58,"py":240},
+            {"x":140,"y":772,"w":116,"h":245,"px":60,"py":241},
+            {"x":524,"y":772,"w":116,"h":245,"px":60,"py":241},
+            {"x":908,"y":772,"w":111,"h":245,"px":59,"py":241},
+            {"x":1291,"y":772,"w":111,"h":245,"px":59,"py":241}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elowen_vale",
+      "clips": [
+        {"name":"Idle pose","image":"sheet_elowen_vale","fps":12,"loop":false,"referenceHeight":411,"frames":[{"x":115,"y":14,"w":216,"h":419,"px":103,"py":415}]},
+        {
+          "name": "Reveal key",
+          "image": "sheet_elowen_vale",
+          "fps": 10,
+          "loop": false,
+          "referenceHeight": 412,
+          "frames": [
+            {"x":115,"y":14,"w":216,"h":419,"px":103,"py":415},
+            {"x":560,"y":13,"w":215,"h":420,"px":103,"py":416},
+            {"x":1004,"y":12,"w":218,"h":421,"px":105,"py":417},
+            {"x":1448,"y":12,"w":220,"h":421,"px":104,"py":417},
+            {"x":115,"y":456,"w":229,"h":420,"px":107,"py":416},
+            {"x":560,"y":456,"w":234,"h":420,"px":106,"py":416},
+            {"x":1003,"y":456,"w":266,"h":420,"px":110,"py":416},
+            {"x":1448,"y":456,"w":268,"h":421,"px":112,"py":417}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anouk_harrow",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_anouk_harrow_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 697,
+          "frames": [{"x":146,"y":10,"w":260,"h":705,"px":142,"py":701}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_anouk_harrow",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 317,
+          "frames": [
+            {"x":117,"y":22,"w":195,"h":326,"px":93,"py":322},
+            {"x":485,"y":27,"w":132,"h":322,"px":72,"py":318},
+            {"x":836,"y":23,"w":131,"h":325,"px":70,"py":321},
+            {"x":1171,"y":17,"w":180,"h":327,"px":87,"py":323},
+            {"x":115,"y":386,"w":199,"h":322,"px":95,"py":318},
+            {"x":486,"y":390,"w":134,"h":319,"px":71,"py":315},
+            {"x":836,"y":385,"w":143,"h":325,"px":71,"py":321},
+            {"x":1176,"y":378,"w":187,"h":328,"px":83,"py":324}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_anouk_harrow",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 317,
+          "frames": [
+            {"x":117,"y":22,"w":195,"h":326,"px":93,"py":322},
+            {"x":485,"y":27,"w":132,"h":322,"px":72,"py":318},
+            {"x":836,"y":23,"w":131,"h":325,"px":70,"py":321},
+            {"x":1171,"y":17,"w":180,"h":327,"px":87,"py":323},
+            {"x":115,"y":386,"w":199,"h":322,"px":95,"py":318},
+            {"x":486,"y":390,"w":134,"h":319,"px":71,"py":315},
+            {"x":836,"y":385,"w":143,"h":325,"px":71,"py":321},
+            {"x":1176,"y":378,"w":187,"h":328,"px":83,"py":324}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_anouk_harrow",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 322,
+          "frames": [
+            {"x":126,"y":744,"w":134,"h":329,"px":73,"py":325},
+            {"x":482,"y":742,"w":137,"h":331,"px":74,"py":327},
+            {"x":834,"y":743,"w":160,"h":330,"px":75,"py":326},
+            {"x":1192,"y":743,"w":132,"h":330,"px":72,"py":326}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aster_rowe",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_aster_rowe_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 695,
+          "frames": [{"x":123,"y":10,"w":248,"h":703,"px":126,"py":699}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_aster_rowe",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 313,
+          "frames": [
+            {"x":109,"y":19,"w":180,"h":319,"px":82,"py":315},
+            {"x":481,"y":19,"w":141,"h":318,"px":66,"py":314},
+            {"x":848,"y":18,"w":119,"h":321,"px":60,"py":317},
+            {"x":1205,"y":12,"w":135,"h":324,"px":66,"py":320},
+            {"x":99,"y":376,"w":193,"h":324,"px":88,"py":320},
+            {"x":483,"y":383,"w":139,"h":317,"px":65,"py":313},
+            {"x":849,"y":383,"w":137,"h":317,"px":64,"py":313},
+            {"x":1212,"y":378,"w":141,"h":322,"px":66,"py":318}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_aster_rowe",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 313,
+          "frames": [
+            {"x":109,"y":19,"w":180,"h":319,"px":82,"py":315},
+            {"x":481,"y":19,"w":141,"h":318,"px":66,"py":314},
+            {"x":848,"y":18,"w":119,"h":321,"px":60,"py":317},
+            {"x":1205,"y":12,"w":135,"h":324,"px":66,"py":320},
+            {"x":99,"y":376,"w":193,"h":324,"px":88,"py":320},
+            {"x":483,"y":383,"w":139,"h":317,"px":65,"py":313},
+            {"x":849,"y":383,"w":137,"h":317,"px":64,"py":313},
+            {"x":1212,"y":378,"w":141,"h":322,"px":66,"py":318}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_aster_rowe",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 317,
+          "frames": [
+            {"x":128,"y":742,"w":120,"h":325,"px":61,"py":321},
+            {"x":492,"y":742,"w":124,"h":325,"px":64,"py":321},
+            {"x":848,"y":742,"w":161,"h":325,"px":68,"py":321},
+            {"x":1214,"y":742,"w":120,"h":325,"px":61,"py":321}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beckett_shore",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_beckett_shore_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 702,
+          "frames": [{"x":93,"y":9,"w":349,"h":710,"px":173,"py":706}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_beckett_shore",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 316,
+          "frames": [
+            {"x":109,"y":19,"w":211,"h":323,"px":96,"py":319},
+            {"x":471,"y":20,"w":163,"h":322,"px":85,"py":318},
+            {"x":842,"y":18,"w":130,"h":324,"px":62,"py":320},
+            {"x":1179,"y":14,"w":163,"h":328,"px":78,"py":324},
+            {"x":97,"y":372,"w":234,"h":328,"px":108,"py":324},
+            {"x":486,"y":376,"w":134,"h":324,"px":67,"py":320},
+            {"x":842,"y":377,"w":149,"h":322,"px":67,"py":318},
+            {"x":1189,"y":374,"w":168,"h":326,"px":78,"py":322}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_beckett_shore",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 316,
+          "frames": [
+            {"x":109,"y":19,"w":211,"h":323,"px":96,"py":319},
+            {"x":471,"y":20,"w":163,"h":322,"px":85,"py":318},
+            {"x":842,"y":18,"w":130,"h":324,"px":62,"py":320},
+            {"x":1179,"y":14,"w":163,"h":328,"px":78,"py":324},
+            {"x":97,"y":372,"w":234,"h":328,"px":108,"py":324},
+            {"x":486,"y":376,"w":134,"h":324,"px":67,"py":320},
+            {"x":842,"y":377,"w":149,"h":322,"px":67,"py":318},
+            {"x":1189,"y":374,"w":168,"h":326,"px":78,"py":322}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_beckett_shore",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 333,
+          "frames": [
+            {"x":124,"y":738,"w":168,"h":338,"px":76,"py":334},
+            {"x":486,"y":732,"w":166,"h":345,"px":74,"py":341},
+            {"x":836,"y":736,"w":187,"h":341,"px":81,"py":337},
+            {"x":1194,"y":738,"w":167,"h":338,"px":75,"py":334}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elowen_charter",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_elowen_charter_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 707,
+          "frames": [{"x":115,"y":7,"w":275,"h":715,"px":146,"py":711}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_elowen_charter",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 314,
+          "frames": [
+            {"x":115,"y":19,"w":194,"h":323,"px":98,"py":319},
+            {"x":474,"y":21,"w":163,"h":319,"px":84,"py":315},
+            {"x":826,"y":20,"w":145,"h":320,"px":80,"py":316},
+            {"x":1172,"y":18,"w":157,"h":322,"px":76,"py":318},
+            {"x":108,"y":380,"w":202,"h":322,"px":105,"py":318},
+            {"x":479,"y":384,"w":154,"h":319,"px":79,"py":315},
+            {"x":826,"y":382,"w":140,"h":320,"px":82,"py":316},
+            {"x":1170,"y":379,"w":158,"h":322,"px":78,"py":318}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_elowen_charter",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 314,
+          "frames": [
+            {"x":115,"y":19,"w":194,"h":323,"px":98,"py":319},
+            {"x":474,"y":21,"w":163,"h":319,"px":84,"py":315},
+            {"x":826,"y":20,"w":145,"h":320,"px":80,"py":316},
+            {"x":1172,"y":18,"w":157,"h":322,"px":76,"py":318},
+            {"x":108,"y":380,"w":202,"h":322,"px":105,"py":318},
+            {"x":479,"y":384,"w":154,"h":319,"px":79,"py":315},
+            {"x":826,"y":382,"w":140,"h":320,"px":82,"py":316},
+            {"x":1170,"y":379,"w":158,"h":322,"px":78,"py":318}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_elowen_charter",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 319,
+          "frames": [
+            {"x":130,"y":741,"w":138,"h":327,"px":74,"py":323},
+            {"x":484,"y":739,"w":137,"h":329,"px":75,"py":325},
+            {"x":829,"y":742,"w":162,"h":326,"px":77,"py":322},
+            {"x":1183,"y":742,"w":135,"h":326,"px":73,"py":322}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollis_quince",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_hollis_quince_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 662,
+          "frames": [{"x":165,"y":18,"w":254,"h":670,"px":130,"py":666}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_hollis_quince",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 314,
+          "frames": [
+            {"x":164,"y":21,"w":168,"h":323,"px":71,"py":319},
+            {"x":499,"y":25,"w":142,"h":318,"px":63,"py":314},
+            {"x":832,"y":23,"w":125,"h":320,"px":57,"py":316},
+            {"x":1161,"y":13,"w":124,"h":330,"px":56,"py":326},
+            {"x":152,"y":381,"w":176,"h":322,"px":83,"py":318},
+            {"x":500,"y":388,"w":133,"h":316,"px":62,"py":312},
+            {"x":829,"y":386,"w":129,"h":319,"px":59,"py":315},
+            {"x":1164,"y":376,"w":124,"h":329,"px":55,"py":325}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_hollis_quince",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 314,
+          "frames": [
+            {"x":164,"y":21,"w":168,"h":323,"px":71,"py":319},
+            {"x":499,"y":25,"w":142,"h":318,"px":63,"py":314},
+            {"x":832,"y":23,"w":125,"h":320,"px":57,"py":316},
+            {"x":1161,"y":13,"w":124,"h":330,"px":56,"py":326},
+            {"x":152,"y":381,"w":176,"h":322,"px":83,"py":318},
+            {"x":500,"y":388,"w":133,"h":316,"px":62,"py":312},
+            {"x":829,"y":386,"w":129,"h":319,"px":59,"py":315},
+            {"x":1164,"y":376,"w":124,"h":329,"px":55,"py":325}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_hollis_quince",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 321,
+          "frames": [
+            {"x":153,"y":739,"w":127,"h":329,"px":62,"py":325},
+            {"x":487,"y":739,"w":124,"h":328,"px":63,"py":324},
+            {"x":808,"y":737,"w":165,"h":331,"px":72,"py":327},
+            {"x":1162,"y":739,"w":125,"h":328,"px":60,"py":324}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iona_pebble",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_iona_pebble_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 700,
+          "frames": [{"x":133,"y":14,"w":255,"h":708,"px":137,"py":704}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_iona_pebble",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 314,
+          "frames": [
+            {"x":125,"y":23,"w":183,"h":323,"px":90,"py":319},
+            {"x":472,"y":26,"w":160,"h":319,"px":93,"py":315},
+            {"x":844,"y":26,"w":128,"h":319,"px":68,"py":315},
+            {"x":1198,"y":19,"w":131,"h":326,"px":70,"py":322},
+            {"x":123,"y":382,"w":195,"h":322,"px":93,"py":318},
+            {"x":485,"y":389,"w":138,"h":315,"px":77,"py":311},
+            {"x":844,"y":386,"w":129,"h":320,"px":68,"py":316},
+            {"x":1196,"y":382,"w":132,"h":323,"px":72,"py":319}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_iona_pebble",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 314,
+          "frames": [
+            {"x":125,"y":23,"w":183,"h":323,"px":90,"py":319},
+            {"x":472,"y":26,"w":160,"h":319,"px":93,"py":315},
+            {"x":844,"y":26,"w":128,"h":319,"px":68,"py":315},
+            {"x":1198,"y":19,"w":131,"h":326,"px":70,"py":322},
+            {"x":123,"y":382,"w":195,"h":322,"px":93,"py":318},
+            {"x":485,"y":389,"w":138,"h":315,"px":77,"py":311},
+            {"x":844,"y":386,"w":129,"h":320,"px":68,"py":316},
+            {"x":1196,"y":382,"w":132,"h":323,"px":72,"py":319}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_iona_pebble",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 315,
+          "frames": [
+            {"x":131,"y":747,"w":133,"h":322,"px":72,"py":318},
+            {"x":486,"y":744,"w":139,"h":325,"px":76,"py":321},
+            {"x":839,"y":746,"w":164,"h":323,"px":77,"py":319},
+            {"x":1196,"y":747,"w":132,"h":322,"px":71,"py":318}
+          ]
+        },
+        {
+          "name": "Talk with parcel",
+          "image": "sheet_iona_pebble_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 701,
+          "frames": [{"x":1758,"y":13,"w":263,"h":709,"px":142,"py":705}]
+        }
+      ]
+    },
+    {
+      "id": "juniper_hale",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_juniper_hale_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 691,
+          "frames": [{"x":125,"y":13,"w":269,"h":699,"px":138,"py":695}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_juniper_hale",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 328,
+          "frames": [
+            {"x":118,"y":13,"w":207,"h":338,"px":101,"py":334},
+            {"x":484,"y":16,"w":145,"h":336,"px":72,"py":332},
+            {"x":838,"y":15,"w":132,"h":337,"px":71,"py":333},
+            {"x":1189,"y":7,"w":145,"h":343,"px":69,"py":339},
+            {"x":113,"y":374,"w":198,"h":334,"px":88,"py":330},
+            {"x":471,"y":379,"w":164,"h":328,"px":78,"py":324},
+            {"x":837,"y":375,"w":139,"h":331,"px":67,"py":327},
+            {"x":1188,"y":371,"w":145,"h":334,"px":74,"py":330}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_juniper_hale",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 328,
+          "frames": [
+            {"x":118,"y":13,"w":207,"h":338,"px":101,"py":334},
+            {"x":484,"y":16,"w":145,"h":336,"px":72,"py":332},
+            {"x":838,"y":15,"w":132,"h":337,"px":71,"py":333},
+            {"x":1189,"y":7,"w":145,"h":343,"px":69,"py":339},
+            {"x":113,"y":374,"w":198,"h":334,"px":88,"py":330},
+            {"x":471,"y":379,"w":164,"h":328,"px":78,"py":324},
+            {"x":837,"y":375,"w":139,"h":331,"px":67,"py":327},
+            {"x":1188,"y":371,"w":145,"h":334,"px":74,"py":330}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_juniper_hale",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 337,
+          "frames": [
+            {"x":133,"y":733,"w":138,"h":345,"px":68,"py":341},
+            {"x":481,"y":733,"w":141,"h":345,"px":73,"py":341},
+            {"x":834,"y":735,"w":163,"h":343,"px":75,"py":339},
+            {"x":1194,"y":734,"w":136,"h":344,"px":68,"py":340}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liora_fenwick",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_liora_fenwick_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 703,
+          "frames": [{"x":155,"y":10,"w":246,"h":711,"px":121,"py":707}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_liora_fenwick",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 322,
+          "frames": [
+            {"x":127,"y":22,"w":189,"h":330,"px":100,"py":326},
+            {"x":478,"y":23,"w":155,"h":328,"px":86,"py":324},
+            {"x":839,"y":20,"w":119,"h":332,"px":62,"py":328},
+            {"x":1172,"y":19,"w":128,"h":332,"px":68,"py":328},
+            {"x":114,"y":385,"w":205,"h":326,"px":99,"py":322},
+            {"x":479,"y":381,"w":152,"h":330,"px":79,"py":326},
+            {"x":840,"y":381,"w":122,"h":329,"px":65,"py":325},
+            {"x":1181,"y":380,"w":126,"h":330,"px":64,"py":326}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_liora_fenwick",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 322,
+          "frames": [
+            {"x":127,"y":22,"w":189,"h":330,"px":100,"py":326},
+            {"x":478,"y":23,"w":155,"h":328,"px":86,"py":324},
+            {"x":839,"y":20,"w":119,"h":332,"px":62,"py":328},
+            {"x":1172,"y":19,"w":128,"h":332,"px":68,"py":328},
+            {"x":114,"y":385,"w":205,"h":326,"px":99,"py":322},
+            {"x":479,"y":381,"w":152,"h":330,"px":79,"py":326},
+            {"x":840,"y":381,"w":122,"h":329,"px":65,"py":325},
+            {"x":1181,"y":380,"w":126,"h":330,"px":64,"py":326}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_liora_fenwick",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 322,
+          "frames": [
+            {"x":143,"y":742,"w":123,"h":330,"px":64,"py":326},
+            {"x":493,"y":739,"w":126,"h":333,"px":67,"py":329},
+            {"x":836,"y":742,"w":155,"h":330,"px":70,"py":326},
+            {"x":1188,"y":742,"w":125,"h":330,"px":65,"py":326}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maribel_frost",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_maribel_frost_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 690,
+          "frames": [{"x":112,"y":13,"w":283,"h":698,"px":150,"py":694}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_maribel_frost",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 326,
+          "frames": [
+            {"x":107,"y":13,"w":192,"h":333,"px":90,"py":329},
+            {"x":483,"y":18,"w":162,"h":328,"px":77,"py":324},
+            {"x":857,"y":14,"w":128,"h":332,"px":64,"py":328},
+            {"x":1220,"y":9,"w":142,"h":337,"px":64,"py":333},
+            {"x":106,"y":370,"w":194,"h":338,"px":91,"py":334},
+            {"x":480,"y":376,"w":166,"h":332,"px":81,"py":328},
+            {"x":856,"y":374,"w":130,"h":334,"px":66,"py":330},
+            {"x":1215,"y":370,"w":139,"h":336,"px":67,"py":332}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_maribel_frost",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 326,
+          "frames": [
+            {"x":107,"y":13,"w":192,"h":333,"px":90,"py":329},
+            {"x":483,"y":18,"w":162,"h":328,"px":77,"py":324},
+            {"x":857,"y":14,"w":128,"h":332,"px":64,"py":328},
+            {"x":1220,"y":9,"w":142,"h":337,"px":64,"py":333},
+            {"x":106,"y":370,"w":194,"h":338,"px":91,"py":334},
+            {"x":480,"y":376,"w":166,"h":332,"px":81,"py":328},
+            {"x":856,"y":374,"w":130,"h":334,"px":66,"py":330},
+            {"x":1215,"y":370,"w":139,"h":336,"px":67,"py":332}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_maribel_frost",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 331,
+          "frames": [
+            {"x":126,"y":736,"w":136,"h":339,"px":72,"py":335},
+            {"x":482,"y":736,"w":138,"h":339,"px":73,"py":335},
+            {"x":838,"y":738,"w":175,"h":337,"px":83,"py":333},
+            {"x":1203,"y":736,"w":137,"h":339,"px":73,"py":335}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miriam_underwood",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_miriam_underwood_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 700,
+          "frames": [{"x":118,"y":12,"w":263,"h":708,"px":143,"py":704}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_miriam_underwood",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 315,
+          "frames": [
+            {"x":109,"y":21,"w":193,"h":323,"px":94,"py":319},
+            {"x":472,"y":23,"w":163,"h":321,"px":81,"py":317},
+            {"x":836,"y":21,"w":126,"h":323,"px":68,"py":319},
+            {"x":1184,"y":16,"w":128,"h":329,"px":70,"py":325},
+            {"x":108,"y":384,"w":196,"h":322,"px":94,"py":318},
+            {"x":468,"y":385,"w":164,"h":322,"px":85,"py":318},
+            {"x":836,"y":385,"w":126,"h":321,"px":68,"py":317},
+            {"x":1185,"y":378,"w":129,"h":327,"px":70,"py":323}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_miriam_underwood",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 315,
+          "frames": [
+            {"x":109,"y":21,"w":193,"h":323,"px":94,"py":319},
+            {"x":472,"y":23,"w":163,"h":321,"px":81,"py":317},
+            {"x":836,"y":21,"w":126,"h":323,"px":68,"py":319},
+            {"x":1184,"y":16,"w":128,"h":329,"px":70,"py":325},
+            {"x":108,"y":384,"w":196,"h":322,"px":94,"py":318},
+            {"x":468,"y":385,"w":164,"h":322,"px":85,"py":318},
+            {"x":836,"y":385,"w":126,"h":321,"px":68,"py":317},
+            {"x":1185,"y":378,"w":129,"h":327,"px":70,"py":323}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_miriam_underwood",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 319,
+          "frames": [
+            {"x":128,"y":746,"w":131,"h":326,"px":70,"py":322},
+            {"x":481,"y":745,"w":134,"h":327,"px":73,"py":323},
+            {"x":828,"y":745,"w":173,"h":327,"px":83,"py":323},
+            {"x":1191,"y":746,"w":128,"h":326,"px":69,"py":322}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nella_finch",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_nella_finch_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 682,
+          "frames": [{"x":116,"y":17,"w":265,"h":690,"px":145,"py":686}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_nella_finch",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 320,
+          "frames": [
+            {"x":120,"y":17,"w":189,"h":328,"px":89,"py":324},
+            {"x":487,"y":20,"w":157,"h":325,"px":75,"py":321},
+            {"x":836,"y":17,"w":142,"h":328,"px":65,"py":324},
+            {"x":1191,"y":14,"w":148,"h":331,"px":67,"py":327},
+            {"x":116,"y":375,"w":201,"h":329,"px":90,"py":325},
+            {"x":483,"y":380,"w":158,"h":324,"px":73,"py":320},
+            {"x":837,"y":377,"w":147,"h":327,"px":68,"py":323},
+            {"x":1195,"y":374,"w":142,"h":330,"px":65,"py":326}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_nella_finch",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 320,
+          "frames": [
+            {"x":120,"y":17,"w":189,"h":328,"px":89,"py":324},
+            {"x":487,"y":20,"w":157,"h":325,"px":75,"py":321},
+            {"x":836,"y":17,"w":142,"h":328,"px":65,"py":324},
+            {"x":1191,"y":14,"w":148,"h":331,"px":67,"py":327},
+            {"x":116,"y":375,"w":201,"h":329,"px":90,"py":325},
+            {"x":483,"y":380,"w":158,"h":324,"px":73,"py":320},
+            {"x":837,"y":377,"w":147,"h":327,"px":68,"py":323},
+            {"x":1195,"y":374,"w":142,"h":330,"px":65,"py":326}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_nella_finch",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 332,
+          "frames": [
+            {"x":116,"y":739,"w":146,"h":340,"px":77,"py":336},
+            {"x":475,"y":736,"w":150,"h":343,"px":79,"py":339},
+            {"x":832,"y":741,"w":172,"h":338,"px":80,"py":334},
+            {"x":1194,"y":739,"w":142,"h":340,"px":75,"py":336}
+          ]
+        },
+        {
+          "name": "Show crescent handkerchief",
+          "image": "sheet_nella_finch_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 683,
+          "frames": [{"x":1745,"y":16,"w":348,"h":691,"px":159,"py":687}]
+        }
+      ]
+    },
+    {
+      "id": "oda_lovell",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_oda_lovell_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 701,
+          "frames": [{"x":135,"y":7,"w":261,"h":709,"px":139,"py":705}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_oda_lovell",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 327,
+          "frames": [
+            {"x":105,"y":13,"w":190,"h":335,"px":101,"py":331},
+            {"x":471,"y":18,"w":157,"h":331,"px":89,"py":327},
+            {"x":843,"y":14,"w":127,"h":335,"px":70,"py":331},
+            {"x":1198,"y":10,"w":130,"h":339,"px":72,"py":335},
+            {"x":106,"y":376,"w":194,"h":333,"px":100,"py":329},
+            {"x":487,"y":381,"w":134,"h":329,"px":75,"py":325},
+            {"x":845,"y":377,"w":128,"h":333,"px":71,"py":329},
+            {"x":1198,"y":373,"w":143,"h":337,"px":74,"py":333}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_oda_lovell",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 327,
+          "frames": [
+            {"x":105,"y":13,"w":190,"h":335,"px":101,"py":331},
+            {"x":471,"y":18,"w":157,"h":331,"px":89,"py":327},
+            {"x":843,"y":14,"w":127,"h":335,"px":70,"py":331},
+            {"x":1198,"y":10,"w":130,"h":339,"px":72,"py":335},
+            {"x":106,"y":376,"w":194,"h":333,"px":100,"py":329},
+            {"x":487,"y":381,"w":134,"h":329,"px":75,"py":325},
+            {"x":845,"y":377,"w":128,"h":333,"px":71,"py":329},
+            {"x":1198,"y":373,"w":143,"h":337,"px":74,"py":333}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_oda_lovell",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 328,
+          "frames": [
+            {"x":127,"y":739,"w":132,"h":336,"px":72,"py":332},
+            {"x":477,"y":739,"w":140,"h":336,"px":79,"py":332},
+            {"x":834,"y":739,"w":175,"h":336,"px":80,"py":332},
+            {"x":1201,"y":739,"w":135,"h":336,"px":73,"py":332}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rowan_pike",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_rowan_pike_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 694,
+          "frames": [{"x":152,"y":10,"w":240,"h":702,"px":127,"py":698}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_rowan_pike",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 323,
+          "frames": [
+            {"x":104,"y":11,"w":194,"h":337,"px":86,"py":333},
+            {"x":473,"y":20,"w":161,"h":327,"px":77,"py":323},
+            {"x":854,"y":13,"w":122,"h":334,"px":55,"py":330},
+            {"x":1200,"y":11,"w":135,"h":336,"px":63,"py":332},
+            {"x":102,"y":381,"w":200,"h":329,"px":83,"py":325},
+            {"x":479,"y":384,"w":146,"h":324,"px":71,"py":320},
+            {"x":852,"y":380,"w":116,"h":329,"px":55,"py":325},
+            {"x":1208,"y":378,"w":130,"h":331,"px":60,"py":327}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_rowan_pike",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 323,
+          "frames": [
+            {"x":104,"y":11,"w":194,"h":337,"px":86,"py":333},
+            {"x":473,"y":20,"w":161,"h":327,"px":77,"py":323},
+            {"x":854,"y":13,"w":122,"h":334,"px":55,"py":330},
+            {"x":1200,"y":11,"w":135,"h":336,"px":63,"py":332},
+            {"x":102,"y":381,"w":200,"h":329,"px":83,"py":325},
+            {"x":479,"y":384,"w":146,"h":324,"px":71,"py":320},
+            {"x":852,"y":380,"w":116,"h":329,"px":55,"py":325},
+            {"x":1208,"y":378,"w":130,"h":331,"px":60,"py":327}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_rowan_pike",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 324,
+          "frames": [
+            {"x":133,"y":741,"w":112,"h":332,"px":59,"py":328},
+            {"x":487,"y":737,"w":119,"h":336,"px":65,"py":332},
+            {"x":848,"y":742,"w":158,"h":331,"px":66,"py":327},
+            {"x":1215,"y":742,"w":111,"h":331,"px":58,"py":327}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sabine_kersey",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_sabine_kersey_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 687,
+          "frames": [{"x":118,"y":14,"w":254,"h":695,"px":145,"py":691}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_sabine_kersey",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 317,
+          "frames": [
+            {"x":116,"y":12,"w":192,"h":327,"px":93,"py":323},
+            {"x":476,"y":19,"w":169,"h":319,"px":83,"py":315},
+            {"x":842,"y":15,"w":121,"h":324,"px":65,"py":320},
+            {"x":1186,"y":13,"w":138,"h":325,"px":71,"py":321},
+            {"x":102,"y":374,"w":215,"h":329,"px":104,"py":325},
+            {"x":484,"y":383,"w":145,"h":320,"px":73,"py":316},
+            {"x":844,"y":378,"w":115,"h":325,"px":65,"py":321},
+            {"x":1181,"y":377,"w":150,"h":326,"px":82,"py":322}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_sabine_kersey",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 317,
+          "frames": [
+            {"x":116,"y":12,"w":192,"h":327,"px":93,"py":323},
+            {"x":476,"y":19,"w":169,"h":319,"px":83,"py":315},
+            {"x":842,"y":15,"w":121,"h":324,"px":65,"py":320},
+            {"x":1186,"y":13,"w":138,"h":325,"px":71,"py":321},
+            {"x":102,"y":374,"w":215,"h":329,"px":104,"py":325},
+            {"x":484,"y":383,"w":145,"h":320,"px":73,"py":316},
+            {"x":844,"y":378,"w":115,"h":325,"px":65,"py":321},
+            {"x":1181,"y":377,"w":150,"h":326,"px":82,"py":322}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_sabine_kersey",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 327,
+          "frames": [
+            {"x":131,"y":740,"w":129,"h":335,"px":73,"py":331},
+            {"x":478,"y":736,"w":143,"h":339,"px":82,"py":335},
+            {"x":836,"y":741,"w":167,"h":334,"px":79,"py":330},
+            {"x":1201,"y":741,"w":128,"h":334,"px":72,"py":330}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stellan_rusk",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_stellan_rusk_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 698,
+          "frames": [{"x":130,"y":7,"w":253,"h":706,"px":134,"py":702}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_stellan_rusk",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 311,
+          "frames": [
+            {"x":101,"y":13,"w":186,"h":318,"px":96,"py":314},
+            {"x":479,"y":13,"w":159,"h":319,"px":79,"py":315},
+            {"x":843,"y":13,"w":144,"h":319,"px":79,"py":315},
+            {"x":1206,"y":12,"w":150,"h":321,"px":78,"py":317},
+            {"x":105,"y":375,"w":194,"h":317,"px":94,"py":313},
+            {"x":471,"y":374,"w":163,"h":319,"px":90,"py":315},
+            {"x":853,"y":374,"w":129,"h":321,"px":70,"py":317},
+            {"x":1217,"y":374,"w":128,"h":321,"px":65,"py":317}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_stellan_rusk",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 311,
+          "frames": [
+            {"x":101,"y":13,"w":186,"h":318,"px":96,"py":314},
+            {"x":479,"y":13,"w":159,"h":319,"px":79,"py":315},
+            {"x":843,"y":13,"w":144,"h":319,"px":79,"py":315},
+            {"x":1206,"y":12,"w":150,"h":321,"px":78,"py":317},
+            {"x":105,"y":375,"w":194,"h":317,"px":94,"py":313},
+            {"x":471,"y":374,"w":163,"h":319,"px":90,"py":315},
+            {"x":853,"y":374,"w":129,"h":321,"px":70,"py":317},
+            {"x":1217,"y":374,"w":128,"h":321,"px":65,"py":317}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_stellan_rusk",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 317,
+          "frames": [
+            {"x":132,"y":738,"w":119,"h":325,"px":63,"py":321},
+            {"x":494,"y":739,"w":121,"h":324,"px":66,"py":320},
+            {"x":840,"y":737,"w":171,"h":327,"px":75,"py":323},
+            {"x":1207,"y":738,"w":121,"h":325,"px":64,"py":321}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tomas_wicks",
+      "clips": [
+        {
+          "name": "Idle pose",
+          "image": "sheet_tomas_wicks_atlas",
+          "fps": 12,
+          "loop": false,
+          "referenceHeight": 706,
+          "frames": [{"x":124,"y":10,"w":298,"h":714,"px":142,"py":710}]
+        },
+        {
+          "name": "Walk · right",
+          "image": "sheet_tomas_wicks",
+          "fps": 12,
+          "loop": true,
+          "facing": "right",
+          "referenceHeight": 322,
+          "frames": [
+            {"x":98,"y":16,"w":186,"h":330,"px":88,"py":326},
+            {"x":476,"y":23,"w":145,"h":323,"px":70,"py":319},
+            {"x":851,"y":17,"w":113,"h":329,"px":54,"py":325},
+            {"x":1215,"y":10,"w":124,"h":336,"px":52,"py":332},
+            {"x":99,"y":377,"w":182,"h":331,"px":85,"py":327},
+            {"x":477,"y":384,"w":136,"h":324,"px":68,"py":320},
+            {"x":858,"y":380,"w":102,"h":328,"px":48,"py":324},
+            {"x":1216,"y":373,"w":126,"h":334,"px":53,"py":330}
+          ]
+        },
+        {
+          "name": "Walk · left",
+          "image": "sheet_tomas_wicks",
+          "fps": 12,
+          "loop": true,
+          "mirror": true,
+          "facing": "left",
+          "referenceHeight": 322,
+          "frames": [
+            {"x":98,"y":16,"w":186,"h":330,"px":88,"py":326},
+            {"x":476,"y":23,"w":145,"h":323,"px":70,"py":319},
+            {"x":851,"y":17,"w":113,"h":329,"px":54,"py":325},
+            {"x":1215,"y":10,"w":124,"h":336,"px":52,"py":332},
+            {"x":99,"y":377,"w":182,"h":331,"px":85,"py":327},
+            {"x":477,"y":384,"w":136,"h":324,"px":68,"py":320},
+            {"x":858,"y":380,"w":102,"h":328,"px":48,"py":324},
+            {"x":1216,"y":373,"w":126,"h":334,"px":53,"py":330}
+          ]
+        },
+        {
+          "name": "Talk and acknowledge",
+          "image": "sheet_tomas_wicks",
+          "fps": 8,
+          "loop": false,
+          "facing": "right",
+          "referenceHeight": 324,
+          "frames": [
+            {"x":123,"y":743,"w":132,"h":330,"px":61,"py":326},
+            {"x":483,"y":738,"w":133,"h":335,"px":62,"py":331},
+            {"x":837,"y":741,"w":167,"h":332,"px":72,"py":328},
+            {"x":1202,"y":744,"w":134,"h":329,"px":62,"py":325}
+          ]
+        }
+      ]
+    }
+  ],
+  "placeables": [
+    {"id":"cup","label":"Tea cup","height":40},
+    {"id":"parcel","label":"Parcel","height":54},
+    {"id":"scones","label":"Scones","height":48},
+    {"id":"groceries","label":"Groceries","height":50},
+    {"id":"miso","label":"Miso","height":45,"character":true},
+    {"id":"pip","label":"Pip","height":99,"character":true},
+    {"id":"agnes","label":"Agnes","height":148,"character":true},
+    {"id":"fern","label":"Fern","height":145,"character":true},
+    {"id":"player","label":"Player","height":145,"character":true},
+    {"id":"ordinary","label":"Ordinary shopper","height":145,"character":true},
+    {"id":"lucien","label":"Lucien Vale","height":145,"character":true},
+    {"id":"wren","label":"Wren Hollow","height":145,"character":true},
+    {"id":"conductor","label":"The Conductor","height":145,"character":true},
+    {"id":"elias","label":"Elias Marsh","height":145,"character":true},
+    {"id":"mara","label":"Mara Bell","height":145,"character":true},
+    {"id":"osric","label":"Osric Bellweather","height":145,"character":true},
+    {"id":"elowen_vale","label":"Elowen Vale","height":145,"character":true},
+    {"id":"anouk_harrow","label":"Anouk Harrow","height":145,"character":true},
+    {"id":"aster_rowe","label":"Aster Rowe","height":145,"character":true},
+    {"id":"beckett_shore","label":"Beckett Shore","height":145,"character":true},
+    {"id":"elowen_charter","label":"Elowen Charter","height":145,"character":true},
+    {"id":"hollis_quince","label":"Hollis Quince","height":145,"character":true},
+    {"id":"iona_pebble","label":"Iona Pebble","height":145,"character":true},
+    {"id":"juniper_hale","label":"Juniper Hale","height":145,"character":true},
+    {"id":"liora_fenwick","label":"Liora Fenwick","height":145,"character":true},
+    {"id":"maribel_frost","label":"Maribel Frost","height":145,"character":true},
+    {"id":"miriam_underwood","label":"Miriam Underwood","height":145,"character":true},
+    {"id":"nella_finch","label":"Nella Finch","height":145,"character":true},
+    {"id":"oda_lovell","label":"Oda Lovell","height":145,"character":true},
+    {"id":"rowan_pike","label":"Rowan Pike","height":145,"character":true},
+    {"id":"sabine_kersey","label":"Sabine Kersey","height":145,"character":true},
+    {"id":"stellan_rusk","label":"Stellan Rusk","height":145,"character":true},
+    {"id":"tomas_wicks","label":"Tomas Wicks","height":145,"character":true}
+  ],
+  "overlap": 136,
+  "joinMargin": 700,
+  "products": [
+    {"id":"bread","name":"Bread","price":3,"cost":1,"capacity":12,"initial":8},
+    {"id":"biscuits","name":"Biscuits","price":2,"cost":1,"capacity":12,"initial":6},
+    {"id":"strawberry_milk","name":"Strawberry milk","price":3,"cost":2,"capacity":12,"initial":6},
+    {"id":"blueberry_scone","name":"Blueberry scone","price":4,"cost":2,"capacity":8,"initial":3},
+    {"id":"tea","name":"Tea leaves","price":3,"cost":1,"capacity":12,"initial":6},
+    {"id":"moonflower_tea","name":"Moonflower tea leaves","price":6,"cost":3,"capacity":8,"initial":4},
+    {"id":"brewed_plain_tea","name":"A Little Cup of Tea","price":5,"capacity":6,"ingredient":"tea"},
+    {"id":"brewed_moonflower_tea","name":"Brewed moonflower tea","price":9,"capacity":4,"ingredient":"moonflower_tea"}
+  ],
+  "visitors": [
+    {"id":"agnes","name":"Agnes","items":["bread","biscuits"],"packing":"paper","line":"The bakery smelled of rain this morning. Have you settled in all right?"},
+    {"id":"miriam_underwood","name":"Miriam","items":["bread","brewed_plain_tea"],"packing":"paper","line":"Something warm for the last bus would be lovely."},
+    {
+      "id": "sabine_kersey",
+      "name": "Sabine",
+      "items": ["biscuits","blueberry_scone"],
+      "packing": "reusable",
+      "line": "The tide turned early. I’ve got time to sit a while."
+    },
+    {"id":"mara","name":"Mara","items":["bread","tea"],"packing":"careful","line":"A letter came addressed to the shop. No street number, just Moonmart."},
+    {
+      "id": "pip",
+      "name": "Pip",
+      "items": ["strawberry_milk"],
+      "packing": "careful",
+      "supernatural": true,
+      "line": "Strawberry, please! Do you mind if I stay where it’s warm?"
+    },
+    {
+      "id": "lucien",
+      "name": "Lucien",
+      "items": ["brewed_moonflower_tea","biscuits"],
+      "packing": "careful",
+      "supernatural": true,
+      "line": "Moonflower tea, please. I’ve got another chapter to finish."
+    },
+    {
+      "id": "fern",
+      "name": "Fern",
+      "items": ["moonflower_tea","biscuits"],
+      "packing": "reusable",
+      "supernatural": true,
+      "line": "The grove is very quiet tonight. I’d like something to take back."
+    },
+    {
+      "id": "wren",
+      "name": "Wren",
+      "items": ["moonflower_tea","blueberry_scone"],
+      "packing": "reusable",
+      "supernatural": true,
+      "line": "I followed the shop light all the way down Crescent Lane."
+    },
+    {"id":"ordinary","name":"Late shopper","items":["bread"],"packing":"paper","line":"Something for breakfast, please. I’m glad you’re still open."}
+  ],
+  "media": [
+    {"id":"bellwether_coast_path","file":"assets/browser/scenes/bellwether_coast_path_storybook.jpg"},
+    {"id":"bellwether_harbour_join","file":"assets/browser/scenes/bellwether_harbour_join_storybook.jpg"},
+    {"id":"bellwether_headland_join","file":"assets/browser/scenes/bellwether_headland_join_storybook.jpg"},
+    {"id":"bellwether_homes","file":"assets/browser/scenes/bellwether_homes_storybook.jpg"},
+    {"id":"bellwether_homes_join","file":"assets/browser/scenes/bellwether_homes_join_storybook.jpg"},
+    {"id":"bellwether_overworld_map","file":"assets/browser/ui/bellwether_overworld_map.jpg"},
+    {"id":"bellwether_riverside_wide","file":"assets/browser/scenes/bellwether_riverside_wide_storybook.jpg"},
+    {"id":"bellwether_ruins","file":"assets/browser/scenes/bellwether_ruins_storybook.jpg"},
+    {"id":"bellwether_ruins_join","file":"assets/browser/scenes/bellwether_ruins_join_storybook.jpg"},
+    {"id":"bellwether_square","file":"assets/browser/scenes/bellwether_square_storybook.jpg"},
+    {"id":"bellwether_square_join","file":"assets/browser/scenes/bellwether_square_join_storybook.jpg"},
+    {"id":"bellwether_station","file":"assets/browser/scenes/bellwether_station_storybook.jpg"},
+    {"id":"bellwether_station_join","file":"assets/browser/scenes/bellwether_station_join_storybook.jpg"},
+    {"id":"bellwether_waterfront_join","file":"assets/browser/scenes/bellwether_waterfront_join_storybook.jpg"},
+    {"id":"bellwether_woodland_join","file":"assets/browser/scenes/bellwether_woodland_join_storybook.jpg"},
+    {"id":"between_map","file":"assets/browser/ui/between_map.jpg"},
+    {"id":"bookFlip1","file":"assets/browser/audio/bookFlip1.ogg"},
+    {"id":"button_plum","file":"assets/browser/ui/button_plum.png"},
+    {"id":"crossing_gate","file":"assets/browser/scenes/crossing_gate.jpg"},
+    {"id":"cup","file":"assets/browser/sprites/cup.png"},
+    {"id":"cup_sound","file":"assets/browser/audio/cup.wav"},
+    {"id":"door","file":"assets/browser/audio/door.wav"},
+    {"id":"driftways","file":"assets/browser/scenes/driftways.jpg"},
+    {"id":"forgotten_shore","file":"assets/browser/scenes/forgotten_shore.jpg"},
+    {"id":"forgotten_station","file":"assets/browser/story/forgotten_station.jpg"},
+    {"id":"groceries","file":"assets/browser/sprites/groceries.png"},
+    {"id":"hidden_midnight_room","file":"assets/browser/scenes/hidden_midnight_room.jpg"},
+    {"id":"inspection_coastTide_storybook","file":"assets/browser/scenes/inspection_coastTide_storybook.jpg"},
+    {"id":"inspection_crossingChime_storybook","file":"assets/browser/scenes/inspection_crossingChime_storybook.jpg"},
+    {"id":"inspection_crossingPortal_storybook","file":"assets/browser/scenes/inspection_crossingPortal_storybook.jpg"},
+    {"id":"inspection_driftBridge_storybook","file":"assets/browser/scenes/inspection_driftBridge_storybook.jpg"},
+    {"id":"inspection_driftFalls_storybook","file":"assets/browser/scenes/inspection_driftFalls_storybook.jpg"},
+    {"id":"inspection_driftOverlook_storybook","file":"assets/browser/scenes/inspection_driftOverlook_storybook.jpg"},
+    {"id":"inspection_flame","file":"assets/browser/sprites/inspection_flame.png"},
+    {"id":"inspection_fountain_storybook","file":"assets/browser/scenes/inspection_fountain_storybook.jpg"},
+    {"id":"inspection_glint","file":"assets/browser/sprites/inspection_glint.png"},
+    {"id":"inspection_groveJetty_storybook","file":"assets/browser/scenes/inspection_groveJetty_storybook.jpg"},
+    {"id":"inspection_groveMushrooms_storybook","file":"assets/browser/scenes/inspection_groveMushrooms_storybook.jpg"},
+    {"id":"inspection_grovePool_storybook","file":"assets/browser/scenes/inspection_grovePool_storybook.jpg"},
+    {"id":"inspection_harbourPier_storybook","file":"assets/browser/scenes/inspection_harbourPier_storybook.jpg"},
+    {"id":"inspection_homesGarden_storybook","file":"assets/browser/scenes/inspection_homesGarden_storybook.jpg"},
+    {"id":"inspection_homesNote_storybook","file":"assets/browser/scenes/inspection_homesNote_storybook.jpg"},
+    {"id":"inspection_laneBakery_storybook","file":"assets/browser/scenes/inspection_laneBakery_storybook.jpg"},
+    {"id":"inspection_laneClocks_storybook","file":"assets/browser/scenes/inspection_laneClocks_storybook.jpg"},
+    {"id":"inspection_laneWell_storybook","file":"assets/browser/scenes/inspection_laneWell_storybook.jpg"},
+    {"id":"inspection_lantern_storybook","file":"assets/browser/scenes/inspection_lantern_storybook.jpg"},
+    {"id":"inspection_ledger_storybook","file":"assets/browser/scenes/inspection_ledger_storybook.jpg"},
+    {"id":"inspection_lens_storybook","file":"assets/browser/scenes/inspection_lens_storybook.jpg"},
+    {"id":"inspection_lighthouseSea_storybook","file":"assets/browser/scenes/inspection_lighthouseSea_storybook.jpg"},
+    {"id":"inspection_lighthouseWindow_storybook","file":"assets/browser/scenes/inspection_lighthouseWindow_storybook.jpg"},
+    {"id":"inspection_luggage_storybook","file":"assets/browser/scenes/inspection_luggage_storybook.jpg"},
+    {"id":"inspection_moonflowers_storybook","file":"assets/browser/scenes/inspection_moonflowers_storybook.jpg"},
+    {"id":"inspection_petals","file":"assets/browser/sprites/inspection_petals.png"},
+    {"id":"inspection_reachBell_storybook","file":"assets/browser/scenes/inspection_reachBell_storybook.jpg"},
+    {"id":"inspection_reachLanterns_storybook","file":"assets/browser/scenes/inspection_reachLanterns_storybook.jpg"},
+    {"id":"inspection_reachOverlook_storybook","file":"assets/browser/scenes/inspection_reachOverlook_storybook.jpg"},
+    {"id":"inspection_receipt_storybook","file":"assets/browser/scenes/inspection_receipt_storybook.jpg"},
+    {"id":"inspection_ripples","file":"assets/browser/sprites/inspection_ripples.png"},
+    {"id":"inspection_riverBridge_storybook","file":"assets/browser/scenes/inspection_riverBridge_storybook.jpg"},
+    {"id":"inspection_riverLanding_storybook","file":"assets/browser/scenes/inspection_riverLanding_storybook.jpg"},
+    {"id":"inspection_ruinsArch_storybook","file":"assets/browser/scenes/inspection_ruinsArch_storybook.jpg"},
+    {"id":"inspection_ruinsStone_storybook","file":"assets/browser/scenes/inspection_ruinsStone_storybook.jpg"},
+    {"id":"inspection_shoreBoat_storybook","file":"assets/browser/scenes/inspection_shoreBoat_storybook.jpg"},
+    {"id":"inspection_squareClock_storybook","file":"assets/browser/scenes/inspection_squareClock_storybook.jpg"},
+    {"id":"inspection_squareNotice_storybook","file":"assets/browser/scenes/inspection_squareNotice_storybook.jpg"},
+    {"id":"inspection_stationTrail_storybook","file":"assets/browser/scenes/inspection_stationTrail_storybook.jpg"},
+    {"id":"inspection_townTimetable_storybook","file":"assets/browser/scenes/inspection_townTimetable_storybook.jpg"},
+    {"id":"inspection_viaduct_storybook","file":"assets/browser/scenes/inspection_viaduct_storybook.jpg"},
+    {"id":"inspection_windows_storybook","file":"assets/browser/scenes/inspection_windows_storybook.jpg"},
+    {"id":"inspection_woodShrine_storybook","file":"assets/browser/scenes/inspection_woodShrine_storybook.jpg"},
+    {"id":"lantern_lane","file":"assets/browser/scenes/lantern_lane.jpg"},
+    {"id":"lastlight_express","file":"assets/browser/scenes/lastlight_express.jpg"},
+    {"id":"magic","file":"assets/browser/audio/magic.wav"},
+    {"id":"memory_grove","file":"assets/browser/scenes/memory_grove.jpg"},
+    {"id":"midnight_journal","file":"assets/browser/ui/midnight_journal.jpg"},
+    {"id":"midnight_platform","file":"assets/environment/midnight_platform.png"},
+    {"id":"moonwater_harbour","file":"assets/browser/scenes/moonwater_harbour_storybook.jpg"},
+    {"id":"music","file":"assets/browser/audio/music.wav"},
+    {"id":"Nunito-Variable","file":"assets/browser/fonts/Nunito-Variable.ttf"},
+    {"id":"OFL","file":"assets/browser/fonts/OFL.txt"},
+    {"id":"old_bellwether","file":"assets/browser/scenes/old_bellwether_storybook.jpg"},
+    {"id":"old_lighthouse","file":"assets/browser/scenes/old_lighthouse_storybook.jpg"},
+    {"id":"old_shop_photograph","file":"assets/browser/sprites/old_shop_photograph.png"},
+    {"id":"parallax_between_clouds","file":"assets/browser/sprites/parallax_between_clouds.png"},
+    {"id":"parcel","file":"assets/browser/sprites/parcel.png"},
+    {"id":"pause_illustration_bellwether","file":"assets/browser/ui/pause_illustration_bellwether.jpg"},
+    {"id":"rain_on_window_loop","file":"assets/browser/audio/rain_on_window_loop.wav"},
+    {"id":"rainbell_reach","file":"assets/browser/scenes/rainbell_reach.jpg"},
+    {"id":"register","file":"assets/browser/audio/register.wav"},
+    {"id":"scones","file":"assets/browser/sprites/scones.png"},
+    {"id":"sheet_agnes","file":"assets/characters/animation-pack/sheets/agnes.png"},
+    {"id":"sheet_agnes_atlas","file":"assets/characters/agnes_atlas.png"},
+    {"id":"sheet_agnes_talk_pose","file":"assets/characters/agnes_talk_pose.png"},
+    {"id":"sheet_anouk_harrow","file":"assets/characters/animation-pack/sheets/anouk_harrow.png"},
+    {"id":"sheet_anouk_harrow_atlas","file":"assets/characters/anouk_harrow_atlas.png"},
+    {"id":"sheet_aster_rowe","file":"assets/characters/animation-pack/sheets/aster_rowe.png"},
+    {"id":"sheet_aster_rowe_atlas","file":"assets/characters/aster_rowe_atlas.png"},
+    {"id":"sheet_beckett_shore","file":"assets/characters/animation-pack/sheets/beckett_shore.png"},
+    {"id":"sheet_beckett_shore_atlas","file":"assets/characters/beckett_shore_atlas.png"},
+    {"id":"sheet_conductor","file":"assets/characters/animation-pack/sheets/conductor.png"},
+    {"id":"sheet_conductor_atlas","file":"assets/characters/conductor_atlas.png"},
+    {"id":"sheet_elias","file":"assets/characters/animation-pack/sheets/elias.png"},
+    {"id":"sheet_elias_atlas","file":"assets/characters/elias_atlas.png"},
+    {"id":"sheet_elowen_charter","file":"assets/characters/animation-pack/sheets/elowen_charter.png"},
+    {"id":"sheet_elowen_charter_atlas","file":"assets/characters/elowen_charter_atlas.png"},
+    {"id":"sheet_elowen_vale","file":"assets/characters/animation-pack/sheets/elowen_vale.png"},
+    {"id":"sheet_fern","file":"assets/characters/animation-pack/sheets/fern.png"},
+    {"id":"sheet_fern_atlas","file":"assets/characters/fern_atlas.png"},
+    {"id":"sheet_generic_customer_atlas","file":"assets/characters/generic_customer_atlas.png"},
+    {"id":"sheet_hollis_quince","file":"assets/characters/animation-pack/sheets/hollis_quince.png"},
+    {"id":"sheet_hollis_quince_atlas","file":"assets/characters/hollis_quince_atlas.png"},
+    {"id":"sheet_iona_pebble","file":"assets/characters/animation-pack/sheets/iona_pebble.png"},
+    {"id":"sheet_iona_pebble_atlas","file":"assets/characters/iona_pebble_atlas.png"},
+    {"id":"sheet_juniper_hale","file":"assets/characters/animation-pack/sheets/juniper_hale.png"},
+    {"id":"sheet_juniper_hale_atlas","file":"assets/characters/juniper_hale_atlas.png"},
+    {"id":"sheet_liora_fenwick","file":"assets/characters/animation-pack/sheets/liora_fenwick.png"},
+    {"id":"sheet_liora_fenwick_atlas","file":"assets/characters/liora_fenwick_atlas.png"},
+    {"id":"sheet_lucien","file":"assets/characters/animation-pack/sheets/lucien.png"},
+    {"id":"sheet_lucien_atlas","file":"assets/characters/lucien_atlas.png"},
+    {"id":"sheet_lucien_sip","file":"assets/characters/animation-pack/sheets/lucien_sip.png"},
+    {"id":"sheet_mara","file":"assets/characters/animation-pack/sheets/mara.png"},
+    {"id":"sheet_mara_atlas","file":"assets/characters/mara_atlas.png"},
+    {"id":"sheet_maribel_frost","file":"assets/characters/animation-pack/sheets/maribel_frost.png"},
+    {"id":"sheet_maribel_frost_atlas","file":"assets/characters/maribel_frost_atlas.png"},
+    {"id":"sheet_miriam_underwood","file":"assets/characters/animation-pack/sheets/miriam_underwood.png"},
+    {"id":"sheet_miriam_underwood_atlas","file":"assets/characters/miriam_underwood_atlas.png"},
+    {"id":"sheet_miso_care","file":"assets/characters/animation-pack/sheets/miso_care.png"},
+    {"id":"sheet_miso_pounce","file":"assets/characters/animation-pack/sheets/miso_pounce.png"},
+    {"id":"sheet_miso_rest","file":"assets/characters/animation-pack/sheets/miso_rest.png"},
+    {"id":"sheet_miso_wake","file":"assets/characters/animation-pack/sheets/miso_wake.png"},
+    {"id":"sheet_miso_walk","file":"assets/characters/animation-pack/sheets/miso_walk.png"},
+    {"id":"sheet_nella_finch","file":"assets/characters/animation-pack/sheets/nella_finch.png"},
+    {"id":"sheet_nella_finch_atlas","file":"assets/characters/nella_finch_atlas.png"},
+    {"id":"sheet_oda_lovell","file":"assets/characters/animation-pack/sheets/oda_lovell.png"},
+    {"id":"sheet_oda_lovell_atlas","file":"assets/characters/oda_lovell_atlas.png"},
+    {"id":"sheet_osric","file":"assets/characters/animation-pack/sheets/osric.png"},
+    {"id":"sheet_osric_atlas","file":"assets/characters/osric_atlas.png"},
+    {"id":"sheet_pip","file":"assets/characters/animation-pack/sheets/pip.png"},
+    {"id":"sheet_pip_cheer","file":"assets/browser/sprites/pip_cheer.png"},
+    {"id":"sheet_pip_phase","file":"assets/characters/animation-pack/sheets/pip_phase.png"},
+    {"id":"sheet_player_atlas","file":"assets/characters/player_atlas.png"},
+    {"id":"sheet_player_carry","file":"assets/characters/animation-pack/sheets/player_carry.png"},
+    {"id":"sheet_player_carry_back","file":"assets/characters/animation-pack/sheets/player_carry_back.png"},
+    {"id":"sheet_player_carry_diagonal_down","file":"assets/characters/animation-pack/sheets/player_carry_diagonal_down.png"},
+    {"id":"sheet_player_carry_diagonal_up","file":"assets/characters/animation-pack/sheets/player_carry_diagonal_up.png"},
+    {"id":"sheet_player_carry_front","file":"assets/characters/animation-pack/sheets/player_carry_front.png"},
+    {"id":"sheet_player_diagonals","file":"assets/browser/sprites/player_diagonals.png"},
+    {"id":"sheet_player_gesture","file":"assets/browser/sprites/player_gesture.png"},
+    {"id":"sheet_player_inspect","file":"assets/characters/animation-pack/sheets/player_inspect.png"},
+    {"id":"sheet_player_prep","file":"assets/characters/animation-pack/sheets/player_prep.png"},
+    {"id":"sheet_player_run_back","file":"assets/characters/animation-pack/sheets/player_run_back.png"},
+    {"id":"sheet_player_run_diagonal_down","file":"assets/characters/animation-pack/sheets/player_run_diagonal_down.png"},
+    {"id":"sheet_player_run_diagonal_up","file":"assets/characters/animation-pack/sheets/player_run_diagonal_up.png"},
+    {"id":"sheet_player_run_front","file":"assets/characters/animation-pack/sheets/player_run_front.png"},
+    {"id":"sheet_player_run_right","file":"assets/characters/animation-pack/sheets/player_run_right.png"},
+    {"id":"sheet_player_shop","file":"assets/characters/animation-pack/sheets/player_shop.png"},
+    {"id":"sheet_player_talk_pose","file":"assets/characters/player_talk_pose.png"},
+    {"id":"sheet_player_walk_back","file":"assets/characters/animation-pack/sheets/player_walk_back.png"},
+    {"id":"sheet_player_walk_diagonal_down","file":"assets/characters/animation-pack/sheets/player_walk_diagonal_down.png"},
+    {"id":"sheet_player_walk_diagonal_up","file":"assets/characters/animation-pack/sheets/player_walk_diagonal_up.png"},
+    {"id":"sheet_player_walk_front","file":"assets/characters/animation-pack/sheets/player_walk_front.png"},
+    {"id":"sheet_player_walk_right","file":"assets/characters/animation-pack/sheets/player_walk_right.png"},
+    {"id":"sheet_rowan_pike","file":"assets/characters/animation-pack/sheets/rowan_pike.png"},
+    {"id":"sheet_rowan_pike_atlas","file":"assets/characters/rowan_pike_atlas.png"},
+    {"id":"sheet_sabine_kersey","file":"assets/characters/animation-pack/sheets/sabine_kersey.png"},
+    {"id":"sheet_sabine_kersey_atlas","file":"assets/characters/sabine_kersey_atlas.png"},
+    {"id":"sheet_shopper","file":"assets/characters/animation-pack/sheets/shopper.png"},
+    {"id":"sheet_shopper_browse","file":"assets/characters/animation-pack/sheets/shopper_browse.png"},
+    {"id":"sheet_shopper_carry","file":"assets/characters/animation-pack/sheets/shopper_carry.png"},
+    {"id":"sheet_shopper_handoff_new","file":"assets/characters/animation-pack/sheets/shopper_handoff_new.png"},
+    {"id":"sheet_stellan_rusk","file":"assets/characters/animation-pack/sheets/stellan_rusk.png"},
+    {"id":"sheet_stellan_rusk_atlas","file":"assets/characters/stellan_rusk_atlas.png"},
+    {"id":"sheet_tomas_wicks","file":"assets/characters/animation-pack/sheets/tomas_wicks.png"},
+    {"id":"sheet_tomas_wicks_atlas","file":"assets/characters/tomas_wicks_atlas.png"},
+    {"id":"sheet_wren","file":"assets/characters/animation-pack/sheets/wren.png"},
+    {"id":"sheet_wren_atlas","file":"assets/characters/wren_atlas.png"},
+    {"id":"shop","file":"assets/browser/scenes/shop.jpg"},
+    {"id":"step","file":"assets/browser/audio/step.wav"},
+    {"id":"thirteenth_chime","file":"assets/browser/story/thirteenth_chime.jpg"},
+    {"id":"whisperwood","file":"assets/browser/scenes/whisperwood_storybook.jpg"}
+  ]
+}

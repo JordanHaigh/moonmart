@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Develop"
+  short_description: "Build and verify Godot gameplay"
+  default_prompt: "Use $godot-develop to add a checkpoint that restores the player after a fall."

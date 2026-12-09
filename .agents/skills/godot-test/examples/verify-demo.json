@@ -1,0 +1,13 @@
+{
+  "name": "Layout and input verification",
+  "scene_path": "res://demo.tscn",
+  "viewport_size": {"width": 640, "height": 360},
+  "steps": [
+    {"type": "ui_report", "node_path": "Panel", "fail_on": ["any"]},
+    {"type": "assert", "node_path": "Panel/Count", "property": "text", "expected": "Count: 0"},
+    {"type": "key", "keycode": 32, "pressed": true},
+    {"type": "wait_frames", "frames": 2},
+    {"type": "key", "keycode": 32, "pressed": false},
+    {"type": "assert", "node_path": "Panel/Count", "property": "text", "expected": "Count: 1"}
+  ]
+}

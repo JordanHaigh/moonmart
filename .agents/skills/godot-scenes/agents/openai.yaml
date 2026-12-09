@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Scenes"
+  short_description: "Edit Godot scenes and resource wiring"
+  default_prompt: "Use $godot-scenes to make this enemy scene reusable and verify its resource links."

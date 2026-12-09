@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot UI"
+  short_description: "Build Godot menus, HUDs, and UI navigation"
+  default_prompt: "Use $godot-ui to fix this pause menu layout and verify controller focus."
